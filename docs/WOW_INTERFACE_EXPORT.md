@@ -1,3 +1,11 @@
+## Warrior Q companion - 2026-11-30
+
+Current live Forever71139/16001 authority verifies283 references. Existing
+SecureTemplates native macrotext dispatch and SlashCommands CAST/USE contracts
+cover a fixed Shield Block command before Revenge; no new API is introduced.
+Only the Keybinds source pin/evidence digest advances. Native cast outcomes,
+proc/cooldown fall-through and combat taint cannot be established by Lua fixtures.
+
 ## Combat lifecycle sweep - 2026-11-27
 
 Current live Forever71139/16001 authority still verifies283 references. Existing

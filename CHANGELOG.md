@@ -1,3 +1,10 @@
+## Unreleased - 2026-11-30
+
+- DEV1.14.25-dev.1 pairs Shield Block and learned Revenge on automatic Defensive
+  Stance Q, preserving manual assignments and Wheel Up Revenge.
+- Validate the shared compiler and paired input in source and generated families;
+  retain native casting/taint acceptance as pending.
+
 ## Unreleased - 2026-11-28 release queue maintenance
 
 - Remove published and byte-verified1.14.25 from the pending release-validation

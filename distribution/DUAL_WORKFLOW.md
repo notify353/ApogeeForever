@@ -1,3 +1,14 @@
+## Warrior Q companion - 2026-11-30
+
+DEV1.14.25-dev.1 advances only Keybinds for automatic Defensive Q: fixed Shield
+Block then learned Revenge. Full central validation is required for the shared
+macro compiler. Keep all other children, Era and releases fixed. Use current
+Forever71139/16001 authority and checked preview/install chained from
+apogee-combat-safety-sweep-20261127, with fresh apogee-warrior-q-revenge-20261130
+rollback. Standing local DEV authorization applies, including an open client.
+No game operation, saves, enabled state, PROD, push, integration or publication.
+Native proc/cooldown fall-through and taint acceptance await owner reload testing.
+
 ## Combat safety release selection - 2026-11-28
 
 Owner explicitly requests check-in, merge and CurseForge deployment. Immutable
