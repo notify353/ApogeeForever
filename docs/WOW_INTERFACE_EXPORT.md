@@ -1,3 +1,11 @@
+## Thunder Clap and Cleave companion - 2026-11-30
+
+Reverified current live Forever71139/16001 with283 references. No new API:
+existing native CAST/USE, macrotext and learned-rank contracts cover static
+Thunder Clap followed by !Cleave. The native engine owns queued-swing/no-toggle
+and cooldown behavior. Offline tests establish commands and secure routing only.
+Advance only the Keybinds source evidence; native acceptance remains separate.
+
 ## Warrior Q companion - 2026-11-30
 
 Current live Forever71139/16001 authority verifies283 references. Existing

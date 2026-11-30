@@ -142,6 +142,8 @@ class LauncherTests(unittest.TestCase):
                         subprocess.run(['lua','tests/vanguard_default_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
                     if (children/'ApogeeKeybinds/tests/intercept_default_spec.lua').is_file():
                         subprocess.run(['lua','tests/intercept_default_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
+                    if (children/'ApogeeKeybinds/tests/thunder_clap_cleave_spec.lua').is_file():
+                        subprocess.run(['lua','tests/thunder_clap_cleave_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
                     if (children/'ApogeeKeybinds/tests/shield_block_revenge_spec.lua').is_file():
                         subprocess.run(['lua','tests/shield_block_revenge_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
                     if (children/'ApogeeKeybinds/tests/warrior_defaults_spec.lua').is_file():

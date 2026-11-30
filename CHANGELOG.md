@@ -1,3 +1,9 @@
+## Unreleased - 2026-11-30 Thunder Clap and Cleave
+
+- DEV1.14.25-dev.2 pairs automatic Defensive Wheel Down Thunder Clap with queued
+  Cleave using native no-toggle syntax. Keep Shift Wheel Down Cleave alone and
+  the owner-accepted Q combination. Native queue/cooldown acceptance is pending.
+
 ## Unreleased - 2026-11-30
 
 - DEV1.14.25-dev.1 pairs Shield Block and learned Revenge on automatic Defensive

@@ -1,3 +1,16 @@
+## Thunder Clap and Cleave companion - 2026-11-30
+
+DEV1.14.25-dev.2 advances only Keybinds: automatic Defensive Wheel Down attempts
+Thunder Clap then !Cleave. Shared compiler queue-prefix support requires full
+central validation. Preserve accepted Q, manual assignments, Shift Wheel Down,
+all other child pins, Era and historical releases. Current Forever71139/16001
+API authority remains unchanged except its source pin. Chain checked DEV preview
+and atomic install from apogee-warrior-q-revenge-20261130 with fresh rollback
+apogee-thunder-cleave-20261130 under standing approval, including an open client.
+No game operation, private saves, enable changes, PROD, push or publication.
+Native repeated-scroll queueing and Thunder Clap cooldown fall-through require
+owner /reload testing; static command tests do not establish engine success.
+
 ## Warrior Q companion - 2026-11-30
 
 DEV1.14.25-dev.1 advances only Keybinds for automatic Defensive Q: fixed Shield
