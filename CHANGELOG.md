@@ -1,3 +1,10 @@
+## [1.14.26] - 2026-12-05
+
+- Add full-height healer party threat rails with clear icon spacing and coalesced updates.
+- Combine Shield Block/Revenge on Warrior Defensive Q and Thunder Clap/Cleave on Defensive Wheel Down.
+- Verify refreshed Forever 71309 API contracts and correct outdated build notices.
+- Select the exact installed DEV.6 runtime; retain truthful limited native acceptance.
+
 ## Unreleased — refreshed API authority, 2026-12-05
 
 - Verify current Forever71309 export and healer threat API contracts.

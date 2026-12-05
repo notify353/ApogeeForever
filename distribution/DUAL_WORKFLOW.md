@@ -1,3 +1,7 @@
+## Healer threat and Warrior release selection - 2026-12-05
+
+Owner requests Git integration and CurseForge publication. Immutable Forever1.14.26 selects the exact installed DEV1.14.25-dev.6 runtime and verified71309 authority. Keep tested child commits as merge ancestors. Full current-export candidate validation passed; run selected-release validation, then exact final-main hosted checks before the authorized production tag. Complete public-byte verification after upload. Native combat/taint acceptance remains separate. Existing DEV install and CurseForge-managed PROD stay untouched locally.
+
 ## Refreshed Forever API verified — 2026-12-05
 
 Owner exported current live Forever1.60.1.71309/interface16001. Product metadata
