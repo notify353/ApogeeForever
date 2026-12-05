@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-05 release queue maintenance
+
+- Remove published and byte-verified 1.14.26 from the pending validation queue; preserve its immutable release selection and installed DEV candidate.
+
 ## [1.14.26] - 2026-12-05
 
 - Add full-height healer party threat rails with clear icon spacing and coalesced updates.
