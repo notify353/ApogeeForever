@@ -1,3 +1,14 @@
+## Accepted healer layout and final sweep — 2026-12-05
+
+Owner accepts DEV.4 visuals and requests final bug sweep/polish. DEV1.14.25-dev.5
+coalesces same-frame threat events into one fresh five-recipient display pass,
+without unrelated aura/target work. Derive inset from width; accepted layout,
+clicks, settings and other pins stay unchanged. Current API review is still
+deferred. Validate current source/generated packages with --offline and
+--skip-frozen-regression, reusing this task's prior full frozen regression.
+Inspect/install from healer-threat-sizing receipt into healer-threat-polish
+backup. No PROD, game operation, private saves, enabled-state or publication.
+
 ## Healer rail sizing correction — 2026-12-05
 
 DEV1.14.25-dev.4 corrects owner-reported tiny/misaligned indicators: colored

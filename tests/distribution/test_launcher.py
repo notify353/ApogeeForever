@@ -78,7 +78,7 @@ class LauncherTests(unittest.TestCase):
                            APOGEE_HEALS_RUNTIME_NAME=heals, APOGEE_HEALS_TEST_ERA='1' if target=='era' else '0')
                 subprocess.run(['lua','tests/healing_defaults_spec.lua'],cwd=children/'ApogeeHeals',env=env,check=True)
                 if target != 'era':
-                    for spec in ('combat_event_burst_spec.lua', 'threat_discovery_access_spec.lua', 'party_threat_spec.lua'):
+                    for spec in ('combat_event_burst_spec.lua', 'threat_discovery_access_spec.lua', 'party_threat_spec.lua', 'party_threat_burst_spec.lua'):
                         if (children/'ApogeeHeals/tests'/spec).is_file():
                             subprocess.run(['lua','tests/'+spec],cwd=children/'ApogeeHeals',env=env,check=True)
                     subprocess.run(['lua','tests/fixed_debuffs_spec.lua'],cwd=children/'ApogeeHeals',env=env,check=True)
