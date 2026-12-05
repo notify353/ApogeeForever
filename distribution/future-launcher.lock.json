@@ -211,7 +211,7 @@
     "flavor": "forever",
     "interface": 16001,
     "product": "wowf",
-    "reviewedBuild": "1.60.1.71139",
+    "reviewedBuild": "1.60.1.71309",
     "version": "1.60.1"
   },
   "futurePackager": {
@@ -224,7 +224,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "1551db7657a2504f14cd44f061c88bc614ce53cd293bd3bd4a8438235d46e1fb",
+  "liveApiEvidenceSha256": "6d7b8b2c2998aeb4d4f82d74e54cb807228213c851bfad22448f27c72214dce6",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",

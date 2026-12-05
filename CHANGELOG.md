@@ -1,3 +1,8 @@
+## Unreleased — refreshed API authority, 2026-12-05
+
+- Verify current Forever71309 export and healer threat API contracts.
+- Preserve installed DEV.5 gameplay and historical release evidence.
+
 ## Accepted healer layout and final sweep — 2026-12-05
 
 Owner accepts DEV.4 visuals and requests final bug sweep/polish. DEV1.14.25-dev.5

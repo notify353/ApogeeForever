@@ -6,10 +6,10 @@
     "flavor": "forever",
     "interface": 16001,
     "product": "wowf",
-    "reviewedBuild": "1.60.1.71139",
+    "reviewedBuild": "1.60.1.71309",
     "version": "1.60.1"
   },
-  "executableSha256": "54ff657c1d27d05f0fc55cb426c9ade06041504e62fc5d2985f83aecacf4b046",
+  "executableSha256": "676679c51488df125f1685bceb3e7850474ac400be44268578eb7b1bfea97e6a",
   "files": [
     {
       "owners": [
@@ -48,7 +48,7 @@
         "ApogeeGroupAlert"
       ],
       "path": "Blizzard_APIDocumentationGenerated/Blizzard_APIDocumentationGenerated.toc",
-      "sha256": "3c7aaa75f1c957f8f54c01a3546dd942e0765da0bf58cb47254a6d09abc51b80"
+      "sha256": "18c0001cb97cba1888f6f0501f8b08b78265b410df39a52c015554b9c19b8db5"
     },
     {
       "owners": [
@@ -2084,7 +2084,7 @@
     }
   ],
   "nativeAccepted": false,
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-05",
   "schema": 1,
   "sourcePins": {
     "ApogeeEssentials": "2ab8273264857bc17164147ce8ed19a0b51fd3ed",
