@@ -1,3 +1,19 @@
+## Healer party aggro DEV candidate — 2026-12-05
+
+DEV1.14.25-dev.3 advances only Heals for independent left-side amber/red party
+threat rails. Preserve the installed Q and Thunder Clap/Cleave defaults, all
+other child/support pins, Era, and immutable releases. Owner explicitly approves
+implementation and installation before the current API review. Retained71139
+exports are historical only; update source-pin binding without advancing their
+review metadata. Native rendering, accuracy and combat acceptance remain pending.
+
+Run full central offline validation, including the new source/generated-family
+regression, then inspect/install with --allow-running-forever-update and
+--defer-forever-api-review. Chain from apogee-thunder-cleave-20261130 and use a
+new apogee-healer-threat-20261205 rollback directory. Keep package/receipt checks,
+atomic DEV writes and installed-byte verification. No game operation, private
+saves, enable preferences, PROD writes, push, integration or publication.
+
 ## Thunder Clap and Cleave companion - 2026-11-30
 
 DEV1.14.25-dev.2 advances only Keybinds: automatic Defensive Wheel Down attempts
