@@ -1,3 +1,95 @@
+## Healer threat and Warrior release selection - 2026-12-05
+
+Owner requests Git integration and CurseForge publication. Immutable Forever1.14.26 selects the exact installed DEV1.14.25-dev.6 runtime and verified71309 authority. Keep tested child commits as merge ancestors. Full current-export candidate validation passed; run selected-release validation, then exact final-main hosted checks before the authorized production tag. Complete public-byte verification after upload. Native combat/taint acceptance remains separate. Existing DEV install and CurseForge-managed PROD stay untouched locally.
+
+## Refreshed Forever API verified — 2026-12-05
+
+Owner exported current live Forever1.60.1.71309/interface16001. Product metadata
+and executable version agree. All283 references are present and fresh;282 match
+the previous71139 hashes. Only Blizzard_APIDocumentationGenerated.toc changed;
+all643 listed documentation files exist. The threat/unit/status-bar/alpha/native
+party-frame source files are unchanged. Preserve71139 as a historical accepted
+lock identity while advancing only the current candidate's offline API evidence.
+
+The exact exported Blizzard party branch calls UnitThreatSituation(displayedUnit)
+without a selected enemy. Nullable/restricted results, both threat events and
+AllowedWhenTainted native value/range/alpha sinks match our implementation.
+Executed current exported party dispatch plus source indicator/burst and native
+tank-threat contract regressions: passed. No indicator runtime change is needed.
+Native C++ rendering/clamping, actual threat states and combat taint still require
+in-game acceptance. The owner already accepted DEV.4 appearance; that is separate.
+
+The broader generated startup check found four stale informational build
+notices. DEV1.14.25-dev.6 updates only those Core/Client.lua notices and Version
+metadata; party-frame and binding behavior is unchanged. Preserve historical
+reviewed builds and future-build warnings. Run full central validation against
+the fresh export, then checked DEV preview/install from the healer-threat-polish
+receipt using a fresh api-71309 backup, without API deferral. Preserve the older
+receipts as historical evidence of the then-deferred review.
+
+## Accepted healer layout and final sweep — 2026-12-05
+
+Owner accepts DEV.4 visuals and requests final bug sweep/polish. DEV1.14.25-dev.5
+coalesces same-frame threat events into one fresh five-recipient display pass,
+without unrelated aura/target work. Derive inset from width; accepted layout,
+clicks, settings and other pins stay unchanged. Current API review is still
+deferred. Validate current source/generated packages with --offline and
+--skip-frozen-regression, reusing this task's prior full frozen regression.
+Inspect/install from healer-threat-sizing receipt into healer-threat-polish
+backup. No PROD, game operation, private saves, enabled-state or publication.
+
+## Healer rail sizing correction — 2026-12-05
+
+DEV1.14.25-dev.4 corrects owner-reported tiny/misaligned indicators: colored
+width10px at normal2x scale and full health/power row height. Reserve a dedicated
+left gutter for food, buff, resurrection and dynamic catalog positions. Only
+Heals changes; preserve threat semantics, secure recipients and other pins.
+API review remains explicitly deferred. Run central offline source/generated
+validation; reuse the unchanged frozen regression from this task's completed
+validation/candidate-validation.json via --skip-frozen-regression. Inspect/install
+chained from apogee-healer-threat-20261205 into a new healer-threat-sizing backup.
+No game operation, private saves, PROD, enabled-state or publication changes.
+
+## Healer party aggro DEV candidate — 2026-12-05
+
+DEV1.14.25-dev.3 advances only Heals for independent left-side amber/red party
+threat rails. Preserve the installed Q and Thunder Clap/Cleave defaults, all
+other child/support pins, Era, and immutable releases. Owner explicitly approves
+implementation and installation before the current API review. Retained71139
+exports are historical only; update source-pin binding without advancing their
+review metadata. Native rendering, accuracy and combat acceptance remain pending.
+
+Run full central offline validation, including the new source/generated-family
+regression, then inspect/install with --allow-running-forever-update and
+--defer-forever-api-review. Chain from apogee-thunder-cleave-20261130 and use a
+new apogee-healer-threat-20261205 rollback directory. Keep package/receipt checks,
+atomic DEV writes and installed-byte verification. No game operation, private
+saves, enable preferences, PROD writes, push, integration or publication.
+
+## Thunder Clap and Cleave companion - 2026-11-30
+
+DEV1.14.25-dev.2 advances only Keybinds: automatic Defensive Wheel Down attempts
+Thunder Clap then !Cleave. Shared compiler queue-prefix support requires full
+central validation. Preserve accepted Q, manual assignments, Shift Wheel Down,
+all other child pins, Era and historical releases. Current Forever71139/16001
+API authority remains unchanged except its source pin. Chain checked DEV preview
+and atomic install from apogee-warrior-q-revenge-20261130 with fresh rollback
+apogee-thunder-cleave-20261130 under standing approval, including an open client.
+No game operation, private saves, enable changes, PROD, push or publication.
+Native repeated-scroll queueing and Thunder Clap cooldown fall-through require
+owner /reload testing; static command tests do not establish engine success.
+
+## Warrior Q companion - 2026-11-30
+
+DEV1.14.25-dev.1 advances only Keybinds for automatic Defensive Q: fixed Shield
+Block then learned Revenge. Full central validation is required for the shared
+macro compiler. Keep all other children, Era and releases fixed. Use current
+Forever71139/16001 authority and checked preview/install chained from
+apogee-combat-safety-sweep-20261127, with fresh apogee-warrior-q-revenge-20261130
+rollback. Standing local DEV authorization applies, including an open client.
+No game operation, saves, enabled state, PROD, push, integration or publication.
+Native proc/cooldown fall-through and taint acceptance await owner reload testing.
+
 ## Combat safety release selection - 2026-11-28
 
 Owner explicitly requests check-in, merge and CurseForge deployment. Immutable

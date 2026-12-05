@@ -1,0 +1,19 @@
+{
+  "version": "1.14.26",
+  "installedDev": "1.14.25-dev.6",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "c3fffc5482a02f4c7539af1376c65f9da3fe475e2c12713b98ce67ccd066a602",
+    "PROD": "377623fd8695092aacecec818b9d22abcde9d62cbbba2cf1a97c013e0a5c6e69"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [
+    "Resized healer indicator appearance",
+    "Warrior Q combination worked"
+  ],
+  "notClaimed": [
+    "Comprehensive live combat and taint testing",
+    "Thunder Clap/Cleave repeated-scroll behavior",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}

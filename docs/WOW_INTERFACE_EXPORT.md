@@ -1,3 +1,60 @@
+## Refreshed Forever API verified — 2026-12-05
+
+Owner exported current live Forever1.60.1.71309/interface16001. Product metadata
+and executable version agree. All283 references are present and fresh;282 match
+the previous71139 hashes. Only Blizzard_APIDocumentationGenerated.toc changed;
+all643 listed documentation files exist. The threat/unit/status-bar/alpha/native
+party-frame source files are unchanged. Preserve71139 as a historical accepted
+lock identity while advancing only the current candidate's offline API evidence.
+
+The exact exported Blizzard party branch calls UnitThreatSituation(displayedUnit)
+without a selected enemy. Nullable/restricted results, both threat events and
+AllowedWhenTainted native value/range/alpha sinks match our implementation.
+Executed current exported party dispatch plus source indicator/burst and native
+tank-threat contract regressions: passed. No indicator runtime change is needed.
+Native C++ rendering/clamping, actual threat states and combat taint still require
+in-game acceptance. The owner already accepted DEV.4 appearance; that is separate.
+
+The broader generated startup check found four stale informational build
+notices. DEV1.14.25-dev.6 updates only those Core/Client.lua notices and Version
+metadata; party-frame and binding behavior is unchanged. Preserve historical
+reviewed builds and future-build warnings. Run full central validation against
+the fresh export, then checked DEV preview/install from the healer-threat-polish
+receipt using a fresh api-71309 backup, without API deferral. Preserve the older
+receipts as historical evidence of the then-deferred review.
+
+## Healer party aggro DEV candidate — 2026-12-05
+
+DEV1.14.25-dev.3 advances only Heals for independent left-side amber/red party
+threat rails. Preserve the installed Q and Thunder Clap/Cleave defaults, all
+other child/support pins, Era, and immutable releases. Owner explicitly approves
+implementation and installation before the current API review. Retained71139
+exports are historical only; update source-pin binding without advancing their
+review metadata. Native rendering, accuracy and combat acceptance remain pending.
+
+Run full central offline validation, including the new source/generated-family
+regression, then inspect/install with --allow-running-forever-update and
+--defer-forever-api-review. Chain from apogee-thunder-cleave-20261130 and use a
+new apogee-healer-threat-20261205 rollback directory. Keep package/receipt checks,
+atomic DEV writes and installed-byte verification. No game operation, private
+saves, enable preferences, PROD writes, push, integration or publication.
+
+## Thunder Clap and Cleave companion - 2026-11-30
+
+Reverified current live Forever71139/16001 with283 references. No new API:
+existing native CAST/USE, macrotext and learned-rank contracts cover static
+Thunder Clap followed by !Cleave. The native engine owns queued-swing/no-toggle
+and cooldown behavior. Offline tests establish commands and secure routing only.
+Advance only the Keybinds source evidence; native acceptance remains separate.
+
+## Warrior Q companion - 2026-11-30
+
+Current live Forever71139/16001 authority verifies283 references. Existing
+SecureTemplates native macrotext dispatch and SlashCommands CAST/USE contracts
+cover a fixed Shield Block command before Revenge; no new API is introduced.
+Only the Keybinds source pin/evidence digest advances. Native cast outcomes,
+proc/cooldown fall-through and combat taint cannot be established by Lua fixtures.
+
 ## Combat lifecycle sweep - 2026-11-27
 
 Current live Forever71139/16001 authority still verifies283 references. Existing

@@ -1,3 +1,28 @@
+## Refreshed Forever API verified — 2026-12-05
+
+Owner exported current live Forever1.60.1.71309/interface16001. Product metadata
+and executable version agree. All283 references are present and fresh;282 match
+the previous71139 hashes. Only Blizzard_APIDocumentationGenerated.toc changed;
+all643 listed documentation files exist. The threat/unit/status-bar/alpha/native
+party-frame source files are unchanged. Preserve71139 as a historical accepted
+lock identity while advancing only the current candidate's offline API evidence.
+
+The exact exported Blizzard party branch calls UnitThreatSituation(displayedUnit)
+without a selected enemy. Nullable/restricted results, both threat events and
+AllowedWhenTainted native value/range/alpha sinks match our implementation.
+Executed current exported party dispatch plus source indicator/burst and native
+tank-threat contract regressions: passed. No indicator runtime change is needed.
+Native C++ rendering/clamping, actual threat states and combat taint still require
+in-game acceptance. The owner already accepted DEV.4 appearance; that is separate.
+
+The broader generated startup check found four stale informational build
+notices. DEV1.14.25-dev.6 updates only those Core/Client.lua notices and Version
+metadata; party-frame and binding behavior is unchanged. Preserve historical
+reviewed builds and future-build warnings. Run full central validation against
+the fresh export, then checked DEV preview/install from the healer-threat-polish
+receipt using a fresh api-71309 backup, without API deferral. Preserve the older
+receipts as historical evidence of the then-deferred review.
+
 ## Accepted DEV.6 selected for Forever1.14.22 - 2026-11-22
 
 The owner reloaded and confirmed Penance works in healing keybinds; the polished

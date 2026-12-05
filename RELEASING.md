@@ -1,3 +1,7 @@
+# Prepared selection - 2026-12-05
+
+Forever **1.14.26** selects the healer threat rails, Warrior defensive combinations and current 71309 API review installed as DEV1.14.25-dev.6. Owner explicitly requests CurseForge deployment, check-in and merge, including the required production tag after exact final-main checks. All generated DEV Lua/XML files match the installed archive. Owner accepted the healer layout and Warrior Q; comprehensive native combat/taint and separate PROD/CurseForge-client acceptance remain unclaimed. See [immutable selection](distribution/releases/1.14.26/manifest.json) and [scoped acceptance](distribution/releases/1.14.26/dev-acceptance.json). Require successful test, aggregate and release-1.14.26 checks on exact final main before publication.
+
 # Prepared selection - 2026-11-28
 
 Forever **1.14.25** selects the combat-safety and buff-range fixes installed as DEV1.14.24-dev.4. The owner explicitly requests check-in, merge and CurseForge deployment, including the required production tag after exact final-main checks. The reviewed child commits are retained as ancestors through merge commits; their validated bytes remain selected. Automated source/generated validation and DEV installed-byte verification passed. The original blocked-action warning has not yet been retested; nativeAccepted:false remains accurate. See [immutable selection](distribution/releases/1.14.25/manifest.json). Require successful test, aggregate and release-1.14.25 checks on exact final main before publication.

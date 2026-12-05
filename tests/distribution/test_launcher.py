@@ -78,7 +78,7 @@ class LauncherTests(unittest.TestCase):
                            APOGEE_HEALS_RUNTIME_NAME=heals, APOGEE_HEALS_TEST_ERA='1' if target=='era' else '0')
                 subprocess.run(['lua','tests/healing_defaults_spec.lua'],cwd=children/'ApogeeHeals',env=env,check=True)
                 if target != 'era':
-                    for spec in ('combat_event_burst_spec.lua', 'threat_discovery_access_spec.lua'):
+                    for spec in ('combat_event_burst_spec.lua', 'threat_discovery_access_spec.lua', 'party_threat_spec.lua', 'party_threat_burst_spec.lua'):
                         if (children/'ApogeeHeals/tests'/spec).is_file():
                             subprocess.run(['lua','tests/'+spec],cwd=children/'ApogeeHeals',env=env,check=True)
                     subprocess.run(['lua','tests/fixed_debuffs_spec.lua'],cwd=children/'ApogeeHeals',env=env,check=True)
@@ -142,6 +142,10 @@ class LauncherTests(unittest.TestCase):
                         subprocess.run(['lua','tests/vanguard_default_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
                     if (children/'ApogeeKeybinds/tests/intercept_default_spec.lua').is_file():
                         subprocess.run(['lua','tests/intercept_default_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
+                    if (children/'ApogeeKeybinds/tests/thunder_clap_cleave_spec.lua').is_file():
+                        subprocess.run(['lua','tests/thunder_clap_cleave_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
+                    if (children/'ApogeeKeybinds/tests/shield_block_revenge_spec.lua').is_file():
+                        subprocess.run(['lua','tests/shield_block_revenge_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
                     if (children/'ApogeeKeybinds/tests/warrior_defaults_spec.lua').is_file():
                         subprocess.run(['lua','tests/warrior_defaults_spec.lua'],cwd=children/'ApogeeKeybinds',env=env,check=True)
                     if (children/'ApogeeKeybinds/tests/shout_countdown_spec.lua').is_file():

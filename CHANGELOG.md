@@ -1,3 +1,58 @@
+## [1.14.26] - 2026-12-05
+
+- Add full-height healer party threat rails with clear icon spacing and coalesced updates.
+- Combine Shield Block/Revenge on Warrior Defensive Q and Thunder Clap/Cleave on Defensive Wheel Down.
+- Verify refreshed Forever 71309 API contracts and correct outdated build notices.
+- Select the exact installed DEV.6 runtime; retain truthful limited native acceptance.
+
+## Unreleased — refreshed API authority, 2026-12-05
+
+- Verify current Forever71309 export and healer threat API contracts.
+- Preserve installed gameplay and historical release evidence.
+- DEV1.14.25-dev.6 recognizes the verified build in four informational notices.
+
+## Accepted healer layout and final sweep — 2026-12-05
+
+Owner accepts DEV.4 visuals and requests final bug sweep/polish. DEV1.14.25-dev.5
+coalesces same-frame threat events into one fresh five-recipient display pass,
+without unrelated aura/target work. Derive inset from width; accepted layout,
+clicks, settings and other pins stay unchanged. Current API review is still
+deferred. Validate current source/generated packages with --offline and
+--skip-frozen-regression, reusing this task's prior full frozen regression.
+Inspect/install from healer-threat-sizing receipt into healer-threat-polish
+backup. No PROD, game operation, private saves, enabled-state or publication.
+
+## Healer rail sizing correction — 2026-12-05
+
+DEV1.14.25-dev.4 corrects owner-reported tiny/misaligned indicators: colored
+width10px at normal2x scale and full health/power row height. Reserve a dedicated
+left gutter for food, buff, resurrection and dynamic catalog positions. Only
+Heals changes; preserve threat semantics, secure recipients and other pins.
+API review remains explicitly deferred. Run central offline source/generated
+validation; reuse the unchanged frozen regression from this task's completed
+validation/candidate-validation.json via --skip-frozen-regression. Inspect/install
+chained from apogee-healer-threat-20261205 into a new healer-threat-sizing backup.
+No game operation, private saves, PROD, enabled-state or publication changes.
+
+## Unreleased — 2026-12-05
+
+- Prepare checked DEV1.14.25-dev.3 with healer party aggro indicators.
+- Current-client API review is explicitly deferred until after local installation.
+- Preserve the installed Warrior combinations and unchanged Era/release pins.
+
+## Unreleased - 2026-11-30 Thunder Clap and Cleave
+
+- DEV1.14.25-dev.2 pairs automatic Defensive Wheel Down Thunder Clap with queued
+  Cleave using native no-toggle syntax. Keep Shift Wheel Down Cleave alone and
+  the owner-accepted Q combination. Native queue/cooldown acceptance is pending.
+
+## Unreleased - 2026-11-30
+
+- DEV1.14.25-dev.1 pairs Shield Block and learned Revenge on automatic Defensive
+  Stance Q, preserving manual assignments and Wheel Up Revenge.
+- Validate the shared compiler and paired input in source and generated families;
+  retain native casting/taint acceptance as pending.
+
 ## Unreleased - 2026-11-28 release queue maintenance
 
 - Remove published and byte-verified1.14.25 from the pending release-validation
