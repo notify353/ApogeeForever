@@ -1,3 +1,15 @@
+## Healer rail sizing correction — 2026-12-05
+
+DEV1.14.25-dev.4 corrects owner-reported tiny/misaligned indicators: colored
+width10px at normal2x scale and full health/power row height. Reserve a dedicated
+left gutter for food, buff, resurrection and dynamic catalog positions. Only
+Heals changes; preserve threat semantics, secure recipients and other pins.
+API review remains explicitly deferred. Run central offline source/generated
+validation; reuse the unchanged frozen regression from this task's completed
+validation/candidate-validation.json via --skip-frozen-regression. Inspect/install
+chained from apogee-healer-threat-20261205 into a new healer-threat-sizing backup.
+No game operation, private saves, PROD, enabled-state or publication changes.
+
 ## Unreleased — 2026-12-05
 
 - Prepare checked DEV1.14.25-dev.3 with healer party aggro indicators.
