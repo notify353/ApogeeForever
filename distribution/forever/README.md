@@ -15,10 +15,13 @@ tank-threat contract regressions: passed. No indicator runtime change is needed.
 Native C++ rendering/clamping, actual threat states and combat taint still require
 in-game acceptance. The owner already accepted DEV.4 appearance; that is separate.
 
-Run full central validation with --forever-client-root and confirm DEV.5 runtime
-bytes remain identical to the installed polish package. Do not rewrite the old
-installation receipt, which correctly records its then-deferred review. Store
-new verification evidence separately; no reinstall for authority-only changes.
+The broader generated startup check found four stale informational build
+notices. DEV1.14.25-dev.6 updates only those Core/Client.lua notices and Version
+metadata; party-frame and binding behavior is unchanged. Preserve historical
+reviewed builds and future-build warnings. Run full central validation against
+the fresh export, then checked DEV preview/install from the healer-threat-polish
+receipt using a fresh api-71309 backup, without API deferral. Preserve the older
+receipts as historical evidence of the then-deferred review.
 
 ## Accepted DEV.6 selected for Forever1.14.22 - 2026-11-22
 

@@ -2087,10 +2087,10 @@
   "reviewedOn": "2026-12-05",
   "schema": 1,
   "sourcePins": {
-    "ApogeeEssentials": "2ab8273264857bc17164147ce8ed19a0b51fd3ed",
-    "ApogeeGroupAlert": "4cae52864353ce14cd3648031732e03dc949e26e",
-    "ApogeeHeals": "beb8d5127fbf2bc7c23ef2a54dd54a83a72a650c",
-    "ApogeeKeybinds": "82e1511a8864f508790aa981ba99a7769125f9bd",
+    "ApogeeEssentials": "41cdca4d1a98de3cb849a4c3aaf8b30a01ab6549",
+    "ApogeeGroupAlert": "ac5301f070fd0d86893497c10aac6995ae64a064",
+    "ApogeeHeals": "eb694043173bfeb6c95c3bb15d5d06ac64d0be3a",
+    "ApogeeKeybinds": "d8c9385736717b83970f86f41736abeb8428d3fe",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }
 }
