@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-09
+
+- Forever DEV keeps the player and target frames visible during combat fade and recognizes reviewed build 71346.
+
 ## Unreleased - 2026-12-05 release queue maintenance
 
 - Remove published and byte-verified 1.14.26 from the pending validation queue; preserve its immutable release selection and installed DEV candidate.
