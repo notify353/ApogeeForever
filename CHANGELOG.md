@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-10
 
+- Forever DEV.4 removes Heroic Strike from the automatic Defensive Stance Shift Wheel Up slot.
 - Forever DEV.3 isolates the Defensive wheel macro limit to its stance and skips attached weapon swaps when all wheel spells are unavailable.
 
 ## Defensive Warrior bindings - 2026-12-10
