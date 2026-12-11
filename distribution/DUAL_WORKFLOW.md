@@ -1,3 +1,7 @@
+## Defensive Warrior bindings - 2026-12-10
+
+Forever 1.14.26-dev.2 assigns Shield Slam to Defensive Q and uses Wheel Up to target at any time and attempt Bloodrage, Shield Block and Revenge in combat. Only the Forever Keybinds source pin advances. Chain the checked DEV installation from the December 9 combat fade receipt.
+
 ## Combat fade DEV update - 2026-12-09
 
 Forever 1.14.26-dev.1 excludes the player and target frames from combat fade. The four startup notices recognize build 71346. The candidate uses the refreshed live export and chains its checked DEV installation from the December 5 API 71309 receipt.
