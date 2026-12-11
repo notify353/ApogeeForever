@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-10
 
+- Forever DEV.6 assigns Defensive Stance R to Concussion Blow and Ctrl + Mouse 4 to Disarm.
 - Forever DEV.5 removes automatic standalone Defensive Cleave. Unmodified Wheel Down retains the Thunder Clap/Cleave combination.
 - Forever DEV.4 removes Heroic Strike from the automatic Defensive Stance Shift Wheel Up slot.
 - Forever DEV.3 isolates the Defensive wheel macro limit to its stance and skips attached weapon swaps when all wheel spells are unavailable.
