@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-10
+
+- Forever DEV.3 isolates the Defensive wheel macro limit to its stance and skips attached weapon swaps when all wheel spells are unavailable.
+
 ## Defensive Warrior bindings - 2026-12-10
 
 Forever 1.14.26-dev.2 assigns Shield Slam to Defensive Q and uses Wheel Up to target at any time and attempt Bloodrage, Shield Block and Revenge in combat. Only the Forever Keybinds source pin advances. Chain the checked DEV installation from the December 9 combat fade receipt.
