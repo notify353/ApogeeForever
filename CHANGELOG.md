@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-11
 
+- Forever DEV.9 shortens Keybinds default hints and highlights learned Wheel Up spells.
 - Forever DEV.8 adds native spell descriptions, binding details and learned wheel combinations to default spell tooltips while configuring Keybinds.
 
 ## Unreleased - 2026-12-10
