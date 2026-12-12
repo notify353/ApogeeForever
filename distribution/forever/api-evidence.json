@@ -2087,9 +2087,9 @@
   "reviewedOn": "2026-12-05",
   "schema": 1,
   "sourcePins": {
-    "ApogeeEssentials": "8bd5ae5c79ea2c30f72e8fe430371faaa9b0c60b",
-    "ApogeeGroupAlert": "b753f7d5f544e305aabbd83cc935d7398a41d32c",
-    "ApogeeHeals": "258116dad38590c8f240b030d8888f1f817e383a",
+    "ApogeeEssentials": "e3515815108d170d7170e5d118d4d4d9a7ce8144",
+    "ApogeeGroupAlert": "085effd00016d979bb4096099164330bdddf7b7f",
+    "ApogeeHeals": "2cc9a3fdd4c9cc09a5eba81f1bf96b75a275fda6",
     "ApogeeKeybinds": "c4909047d913bbfd7a674f065c0d073e8bcca31b",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }

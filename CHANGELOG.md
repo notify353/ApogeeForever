@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-11
 
+- Forever DEV.17 reduces repeated combat work in Heals, Group Alert and Essentials.
 - Forever DEV.16 reduces duplicate Keybinds HUD work and removes per-press flash timers.
 - Forever DEV.15 binds Defensive Shield Slam to Shift Wheel Up while keeping T idle.
 - Forever DEV.14 leaves unassigned Defensive T and Shift+T idle without targeting or attacking.
