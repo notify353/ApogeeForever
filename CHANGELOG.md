@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-11
+
+- Forever DEV.8 adds native spell descriptions, binding details and learned wheel combinations to default spell tooltips while configuring Keybinds.
+
 ## Unreleased - 2026-12-10
 
 - Forever DEV.7 assigns Defensive Stance T to Disarm and Ctrl + Mouse 4 to Victory Rush.
