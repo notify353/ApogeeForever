@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-11
 
+- Forever DEV.16 reduces duplicate Keybinds HUD work and removes per-press flash timers.
 - Forever DEV.15 binds Defensive Shield Slam to Shift Wheel Up while keeping T idle.
 - Forever DEV.14 leaves unassigned Defensive T and Shift+T idle without targeting or attacking.
 - Forever DEV.13 assigns Defensive Stance R to Disarm and T to Shield Slam.
