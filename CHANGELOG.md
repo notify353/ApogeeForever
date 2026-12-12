@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-11
 
+- Forever DEV.13 assigns Defensive Stance R to Disarm and T to Shield Slam.
 - Forever DEV.12 assigns Defensive Stance Q to Concussion Blow and R to Shield Slam.
 - Forever DEV.11 moves Battle Shout from F to Shift Wheel Down in Defensive Stance only.
 - Forever DEV.10 uses short two-column rows for default spell tooltips in Keybinds.
