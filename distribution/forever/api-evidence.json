@@ -363,6 +363,7 @@
     },
     {
       "owners": [
+        "ApogeeHeals",
         "ApogeeKeybinds"
       ],
       "path": "Blizzard_APIDocumentationGenerated/SecretPredicateAPIDocumentation.lua",
@@ -374,6 +375,13 @@
       ],
       "path": "Blizzard_APIDocumentationGenerated/SecretPredicatesDocumentation.lua",
       "sha256": "e4a053e9960da00099f46de2cff25c69d4cb11d051f7c05685d06866ed389815"
+    },
+    {
+      "owners": [
+        "ApogeeHeals"
+      ],
+      "path": "Blizzard_APIDocumentationGenerated/SecretWrapperConstantsDocumentation.lua",
+      "sha256": "8658735814b85e4153f6aba296e776d62874c4e6b5869836e5e35005528c937b"
     },
     {
       "owners": [
@@ -2089,7 +2097,7 @@
   "sourcePins": {
     "ApogeeEssentials": "e3515815108d170d7170e5d118d4d4d9a7ce8144",
     "ApogeeGroupAlert": "085effd00016d979bb4096099164330bdddf7b7f",
-    "ApogeeHeals": "2cc9a3fdd4c9cc09a5eba81f1bf96b75a275fda6",
+    "ApogeeHeals": "4afa794b5e21a2d5a6acfb6955af1a5a5ff0c8ba",
     "ApogeeKeybinds": "c4909047d913bbfd7a674f065c0d073e8bcca31b",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }

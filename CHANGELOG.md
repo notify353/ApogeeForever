@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-13
+
+- Forever DEV.18 keeps long or permanent effects off the priest shield countdown and narrows it to Weakened Soul where permitted.
+
 ## Unreleased - 2026-12-11
 
 - Forever DEV.17 reduces repeated combat work in Heals, Group Alert and Essentials.
