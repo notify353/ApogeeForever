@@ -6,10 +6,10 @@
     "flavor": "forever",
     "interface": 16001,
     "product": "wowf",
-    "reviewedBuild": "1.60.1.71346",
+    "reviewedBuild": "1.60.1.71427",
     "version": "1.60.1"
   },
-  "executableSha256": "02466be11632f96615bd09d4c22a9ee6c2ed890932c2dbea99000b2973b0e4a0",
+  "executableSha256": "29f3c0aacbafc8e7d80d22776c59b21b46fb843cf17f84d7f563c613ad70e351",
   "files": [
     {
       "owners": [
@@ -2092,13 +2092,13 @@
     }
   ],
   "nativeAccepted": false,
-  "reviewedOn": "2026-12-05",
+  "reviewedOn": "2026-12-17",
   "schema": 1,
   "sourcePins": {
-    "ApogeeEssentials": "e3515815108d170d7170e5d118d4d4d9a7ce8144",
-    "ApogeeGroupAlert": "085effd00016d979bb4096099164330bdddf7b7f",
-    "ApogeeHeals": "4afa794b5e21a2d5a6acfb6955af1a5a5ff0c8ba",
-    "ApogeeKeybinds": "c4909047d913bbfd7a674f065c0d073e8bcca31b",
+    "ApogeeEssentials": "539ae818bd77b430734e8094f131d645014859b5",
+    "ApogeeGroupAlert": "912e3ff25ae8558dd7ce1427c5d3680365814a5b",
+    "ApogeeHeals": "7ba6fad4d33bdc41171d9ca349a290b922640ce6",
+    "ApogeeKeybinds": "8defd248278942b61c28855d7e6a5292cfa7b2f2",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }
 }

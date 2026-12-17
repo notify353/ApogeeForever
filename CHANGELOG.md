@@ -1,3 +1,8 @@
+## Unreleased - 2026-12-17
+
+- Forever DEV.19 adds Battle Stance on 1 and Defensive Stance on 2 and Wheel Up in Berserker Stance. Battle and Berserker lose the default spells on F, Shift Wheel Up, Shift Wheel Down and Ctrl Wheel Up. Defensive Stance and custom bindings are unchanged.
+- Verified the refreshed Forever 71427 export and updated the startup notices.
+
 ## Unreleased - 2026-12-13
 
 - Forever DEV.18 keeps long or permanent effects off the priest shield countdown and narrows it to Weakened Soul where permitted.
