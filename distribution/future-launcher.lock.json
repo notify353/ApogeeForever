@@ -49,10 +49,10 @@
       "version": "0.1.0-dev"
     },
     {
-      "commit": "e9cedc3d2e858cd540eb9e783432a1850b5ea5e7",
+      "commit": "5d3eaac363048b1268560c544fd674953a7f5489",
       "files": {
         "Actions/Compile.lua": "21e94a2db2ccc456e659ad407bc2e20b9e030c50c6ce27800f5cd00044e91f91",
-        "Actions/Defaults.lua": "f423acfb0236fe0c38766fb49c7feea5f30a20470f9020587bbf7313e0e54858",
+        "Actions/Defaults.lua": "19fd9b708a4a4eac0bf371c286c4d2c0d3ab48e406f87b81f06e7d23cb00fcff",
         "Actions/Drag.lua": "7a5cb485fc8856393320216cb19000b6d1bbdf2479f1d93c45d793dd3c09f97c",
         "Actions/Identity.lua": "70c688191e45c2046433455a3321d336e0f0c4381513779d88d3ca75f2991877",
         "Actions/Program.lua": "5dd0694ab4c1c3efb7285bac260fd1ba68a6b23b8729092a196b1080fb89019d",
@@ -67,7 +67,7 @@
         "LICENSE": "db8f2e7eaca2d2ff00e6ef2eaf351a1a066dfdd76c830c9b4db4c55d3fc15b4b",
         "Media/Textures/ApogeeLogo.png": "6b901741b85c06da51cf281bc437ff86c44ab65428951403ed047298d23fa10e",
         "NOTICE.md": "f1672e42817d7a61ec552508b4fa2dc9bf6066e97c9e2e9af73f7a4b32020f68",
-        "README.md": "2b3567eb0ec8892291a5460dcfd18439a46e41cf22fca3a07dd89d473c8aaca1",
+        "README.md": "c4378e0946aea2e160c051b5caea6d2499d2aef92eacf2347d40776d676e7d58",
         "Rules/Explosives.lua": "3cf838c86176fc3c8a8b4014d7a8c0cddcaf6ccd268f9b83f7d36b1a35ff5988",
         "Rules/Melee.lua": "bd64811292681fc58d8575f81906878ba7a630ee464a6220edda026999f31e39",
         "Rules/Registry.lua": "e9a4da69db965be76c0eea45f8eacb8b13102c4621c32831a72de572318854cf",
@@ -224,7 +224,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "5aefd8a3824b462b28956fb49d6019f8519908a3117f0b2a5e848723afe433fd",
+  "liveApiEvidenceSha256": "450d4620bfe018a7bde7013bbca600f7c0c7ee6294c22de660ecb4029dc97215",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -256,5 +256,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.26-dev.19"
+  "version": "1.14.26-dev.20"
 }
