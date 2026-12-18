@@ -1,6 +1,10 @@
-## Unreleased - Forever 1.14.27 preparation - 2026-12-17
+## Unreleased - 2026-12-17 release queue maintenance
 
-- Selected the DEV.22 raid, combat, priest countdown and Warrior binding changes for [Forever 1.14.27](distribution/releases/1.14.27/release-notes.md). Publication awaits final checks and owner approval.
+- Removed the verified 1.14.27 release from the pending validation queue.
+
+## [1.14.27] - 2026-12-17
+
+- Published the [Forever 1.14.27 changes](distribution/releases/1.14.27/release-notes.md) to [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10400158) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.27). [Both public archives matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/50216918932).
 
 ## Unreleased - 2026-12-17
 
