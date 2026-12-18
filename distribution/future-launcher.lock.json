@@ -1,7 +1,7 @@
 {
   "children": [
     {
-      "commit": "666aa406011ce018a552fa90ba7ebb0e14bb0e96",
+      "commit": "93b522ac711981f258fedad3d93ae8f9b2cfe18a",
       "files": {
         "ApogeeHeals.lua": "6dbb3feff1b1aac4128dfd565178c79bd0ab496278bc2ecbf1638b3bc66de22e",
         "ApogeeHeals.toc": "7eb9d981ce4f5b6b9151d38e860eb2f1cb2a1ce8b57521f04d393f8e67ab2893",
@@ -12,7 +12,7 @@
         "Buffs/Preferences.lua": "d6f6a648c8782a76c8e1649d07a7bf60767381c64384944a231a9a1394d5f1c2",
         "Buffs/Runtime.lua": "29b3178f6891b8a491dd0f58bcf6c042fbccd6080f203a5610fddbb4990b5127",
         "Buffs/View.lua": "f4bb47955f30a276bdeb8336dd31ef636e3aba59185c2ff22cffe2252ab72270",
-        "CHANGELOG.md": "61fa27c31c7eadbe5a728043ee2291999a34197a608358425b8786b0f9b3c101",
+        "CHANGELOG.md": "d210bfe514f5fc5f636722d05a5c26c2d5537a92abf30efd884e89f55c5a1176",
         "Cleansing/Runtime.lua": "a30a7ef251ead4294994397e51351c960a6d0fa5438ae7540be793e7c779b483",
         "Core/Access.lua": "7e518d6a5a11f608ca797756f0448e88733b2346821c283812231a47c1ab821e",
         "Core/Client.lua": "b69b9b502ec0371efe3b99a2f8e1637f9a4447870c48f7db85784583d446e248",
@@ -23,8 +23,8 @@
         "LICENSE": "db8f2e7eaca2d2ff00e6ef2eaf351a1a066dfdd76c830c9b4db4c55d3fc15b4b",
         "Media/Textures/ApogeeLogo.png": "6b901741b85c06da51cf281bc437ff86c44ab65428951403ed047298d23fa10e",
         "PartyFrames/Preview.lua": "0a2176b7c54dc67ee3ebc2975b2f9106233b40f3c7dc309871ddb901cf2922a5",
-        "PartyFrames/Runtime.lua": "08518a85ca35f9c897199fb01e8187968a57cae1df62df66d212692bb3285508",
-        "PartyFrames/View.lua": "63359b90ba408be6aac0ec38a4436d0d4cd0411fd84da5e9a5de3600f991b6e3",
+        "PartyFrames/Runtime.lua": "163ce9e1f707c32e34138078611e1ead7aae85dbdfaeec0f14f23ee8a2f8cc15",
+        "PartyFrames/View.lua": "5a3d25ee0ef69dfad284fd7ba793e36ebf01126df15e8ac3f9ef032c826f5ecc",
         "README.md": "d81980aeddc9dcc1f92773e70ae88944e221225f365dcbdbcdf856c784379a69",
         "Threat/Diagnostics.lua": "7c71432508520517e684c604f6eefd3c932ba47f264d4aa83c4171d0c2a0923e",
         "Threat/Model.lua": "629c5313befc4d5e1e43e397a9ec1df4d0469c02e2cf710ea23411be61ada85a",
@@ -224,7 +224,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "8a8e07fcfc5138135fa934d969f30c80be714aaa5e0d99e5baef2a9403dc3a9f",
+  "liveApiEvidenceSha256": "5cef926613582483c52e92a7d8f8c015552e262974962c3fe8888dd8e1c88fab",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -256,5 +256,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.26-dev.21"
+  "version": "1.14.26-dev.22"
 }

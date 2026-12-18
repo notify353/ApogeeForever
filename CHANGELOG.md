@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-17
 
+- Forever DEV.22 restores range updates after combat zoning, refreshes player and target values on arrival, and combines roster aura refreshes.
 - Forever DEV.21 keeps the player bar visible in raids and battlegrounds and updates target and target-of-target values immediately on selection changes.
 - Forever DEV.20 adds Wheel Down alongside Wheel Up for Defensive Stance from Battle and Berserker. Defensive Wheel Down still uses Thunder Clap and Cleave.
 - Forever DEV.19 adds Battle Stance on 1 and Defensive Stance on 2 and Wheel Up in Berserker Stance. Battle and Berserker lose the default spells on F, Shift Wheel Up, Shift Wheel Down and Ctrl Wheel Up. Defensive Stance and custom bindings are unchanged.
