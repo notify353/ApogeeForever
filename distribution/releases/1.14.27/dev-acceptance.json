@@ -1,0 +1,18 @@
+{
+  "version": "1.14.27",
+  "installedDev": "1.14.26-dev.22",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "8240a56158be5d82584b7f8bbf0513db8dc629fc1ffdafa9f1516ec91961f4d7",
+    "PROD": "5acbac31270b73d76c7bc150c04aaf10668e0eb130fdc2e33f50449d1c80a141"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [
+    "Priest shield countdown in DEV.18"
+  ],
+  "notClaimed": [
+    "Live battleground transitions and combat taint safety",
+    "Latest Warrior stance wheel changes in game",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}

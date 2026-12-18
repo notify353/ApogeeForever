@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "c0788003561a037b622a465e14d119e517a778765df46d5b96229b38ceffd5dd",
+  "authorization": {
+    "basis": "On 2026-12-17 the owner requested CurseForge deployment and approved preparing Forever 1.14.27 here for review, with separate approval required before publishing. This selection uses DEV.22 sources. The priest shield countdown was confirmed in game. Live battleground transitions, the latest Warrior wheel changes, comprehensive combat taint and separate PROD and CurseForge-client acceptance are unverified. Preparation does not authorize the production tag or upload.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "0e6e8f9a263070810c17d1c6e2b22c3de581d9083e67eb6f2e532b4bf50baa61",
+  "packages": {
+    "DEV": "8240a56158be5d82584b7f8bbf0513db8dc629fc1ffdafa9f1516ec91961f4d7",
+    "PROD": "5acbac31270b73d76c7bc150c04aaf10668e0eb130fdc2e33f50449d1c80a141"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "781ebcfc6c6e9d8503538589b9960043c39d82c084930cf8a5121b282ce80079",
+  "target": "forever",
+  "version": "1.14.27"
+}

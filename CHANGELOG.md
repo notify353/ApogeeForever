@@ -1,3 +1,7 @@
+## Unreleased - Forever 1.14.27 preparation - 2026-12-17
+
+- Selected the DEV.22 raid, combat, priest countdown and Warrior binding changes for [Forever 1.14.27](distribution/releases/1.14.27/release-notes.md). Publication awaits final checks and owner approval.
+
 ## Unreleased - 2026-12-17
 
 - Forever DEV.22 restores range updates after combat zoning, refreshes player and target values on arrival, and combines roster aura refreshes.
