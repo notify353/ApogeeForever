@@ -1,3 +1,48 @@
+## Unreleased - Forever 1.14.27 preparation - 2026-12-17
+
+- Selected the DEV.22 raid, combat, priest countdown and Warrior binding changes for [Forever 1.14.27](distribution/releases/1.14.27/release-notes.md). Publication awaits final checks and owner approval.
+
+## Unreleased - 2026-12-17
+
+- Forever DEV.22 restores range updates after combat zoning, refreshes player and target values on arrival, and combines roster aura refreshes.
+- Forever DEV.21 keeps the player bar visible in raids and battlegrounds and updates target and target-of-target values immediately on selection changes.
+- Forever DEV.20 adds Wheel Down alongside Wheel Up for Defensive Stance from Battle and Berserker. Defensive Wheel Down still uses Thunder Clap and Cleave.
+- Forever DEV.19 adds Battle Stance on 1 and Defensive Stance on 2 and Wheel Up in Berserker Stance. Battle and Berserker lose the default spells on F, Shift Wheel Up, Shift Wheel Down and Ctrl Wheel Up. Defensive Stance and custom bindings are unchanged.
+- Verified the refreshed Forever 71427 export and updated the startup notices.
+
+## Unreleased - 2026-12-13
+
+- Forever DEV.18 keeps long or permanent effects off the priest shield countdown and narrows it to Weakened Soul where permitted.
+
+## Unreleased - 2026-12-11
+
+- Forever DEV.17 reduces repeated combat work in Heals, Group Alert and Essentials.
+- Forever DEV.16 reduces duplicate Keybinds HUD work and removes per-press flash timers.
+- Forever DEV.15 binds Defensive Shield Slam to Shift Wheel Up while keeping T idle.
+- Forever DEV.14 leaves unassigned Defensive T and Shift+T idle without targeting or attacking.
+- Forever DEV.13 assigns Defensive Stance R to Disarm and T to Shield Slam.
+- Forever DEV.12 assigns Defensive Stance Q to Concussion Blow and R to Shield Slam.
+- Forever DEV.11 moves Battle Shout from F to Shift Wheel Down in Defensive Stance only.
+- Forever DEV.10 uses short two-column rows for default spell tooltips in Keybinds.
+- Forever DEV.9 shortens Keybinds default hints and highlights learned Wheel Up spells.
+- Forever DEV.8 adds native spell descriptions, binding details and learned wheel combinations to default spell tooltips while configuring Keybinds.
+
+## Unreleased - 2026-12-10
+
+- Forever DEV.7 assigns Defensive Stance T to Disarm and Ctrl + Mouse 4 to Victory Rush.
+- Forever DEV.6 assigns Defensive Stance R to Concussion Blow and Ctrl + Mouse 4 to Disarm.
+- Forever DEV.5 removes automatic standalone Defensive Cleave. Unmodified Wheel Down retains the Thunder Clap/Cleave combination.
+- Forever DEV.4 removes Heroic Strike from the automatic Defensive Stance Shift Wheel Up slot.
+- Forever DEV.3 isolates the Defensive wheel macro limit to its stance and skips attached weapon swaps when all wheel spells are unavailable.
+
+## Defensive Warrior bindings - 2026-12-10
+
+Forever 1.14.26-dev.2 assigns Shield Slam to Defensive Q and uses Wheel Up to target at any time and attempt Bloodrage, Shield Block and Revenge in combat. Only the Forever Keybinds source pin advances. Chain the checked DEV installation from the December 9 combat fade receipt.
+
+## Unreleased - 2026-12-09
+
+- Forever DEV keeps the player and target frames visible during combat fade and recognizes reviewed build 71346.
+
 ## Unreleased - 2026-12-05 release queue maintenance
 
 - Remove published and byte-verified 1.14.26 from the pending validation queue; preserve its immutable release selection and installed DEV candidate.

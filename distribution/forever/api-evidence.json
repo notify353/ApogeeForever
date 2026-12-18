@@ -6,10 +6,10 @@
     "flavor": "forever",
     "interface": 16001,
     "product": "wowf",
-    "reviewedBuild": "1.60.1.71309",
+    "reviewedBuild": "1.60.1.71427",
     "version": "1.60.1"
   },
-  "executableSha256": "676679c51488df125f1685bceb3e7850474ac400be44268578eb7b1bfea97e6a",
+  "executableSha256": "29f3c0aacbafc8e7d80d22776c59b21b46fb843cf17f84d7f563c613ad70e351",
   "files": [
     {
       "owners": [
@@ -363,6 +363,7 @@
     },
     {
       "owners": [
+        "ApogeeHeals",
         "ApogeeKeybinds"
       ],
       "path": "Blizzard_APIDocumentationGenerated/SecretPredicateAPIDocumentation.lua",
@@ -374,6 +375,13 @@
       ],
       "path": "Blizzard_APIDocumentationGenerated/SecretPredicatesDocumentation.lua",
       "sha256": "e4a053e9960da00099f46de2cff25c69d4cb11d051f7c05685d06866ed389815"
+    },
+    {
+      "owners": [
+        "ApogeeHeals"
+      ],
+      "path": "Blizzard_APIDocumentationGenerated/SecretWrapperConstantsDocumentation.lua",
+      "sha256": "8658735814b85e4153f6aba296e776d62874c4e6b5869836e5e35005528c937b"
     },
     {
       "owners": [
@@ -2084,13 +2092,13 @@
     }
   ],
   "nativeAccepted": false,
-  "reviewedOn": "2026-12-05",
+  "reviewedOn": "2026-12-17",
   "schema": 1,
   "sourcePins": {
-    "ApogeeEssentials": "41cdca4d1a98de3cb849a4c3aaf8b30a01ab6549",
-    "ApogeeGroupAlert": "ac5301f070fd0d86893497c10aac6995ae64a064",
-    "ApogeeHeals": "eb694043173bfeb6c95c3bb15d5d06ac64d0be3a",
-    "ApogeeKeybinds": "d8c9385736717b83970f86f41736abeb8428d3fe",
+    "ApogeeEssentials": "539ae818bd77b430734e8094f131d645014859b5",
+    "ApogeeGroupAlert": "912e3ff25ae8558dd7ce1427c5d3680365814a5b",
+    "ApogeeHeals": "4ce687e3d36b2061b5eacc5e48a4223fdcff4510",
+    "ApogeeKeybinds": "5d3eaac363048b1268560c544fd674953a7f5489",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }
 }

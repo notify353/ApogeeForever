@@ -1,3 +1,12 @@
+# Prepared selection - 2026-12-17
+
+Forever **1.14.27** selects [DEV.22 gameplay](distribution/releases/1.14.27/manifest.json) for build 71427.
+All 102 generated DEV Lua/XML files match installed 1.14.26-dev.22.
+The owner confirmed the priest shield timer. See [scoped acceptance](distribution/releases/1.14.27/dev-acceptance.json)
+for remaining live checks. Preparation is approved. Require successful test,
+aggregate and release-1.14.27 jobs on exact final main and separate owner
+approval before the production tag and publication.
+
 # Prepared selection - 2026-12-05
 
 Forever **1.14.26** selects the healer threat rails, Warrior defensive combinations and current 71309 API review installed as DEV1.14.25-dev.6. Owner explicitly requests CurseForge deployment, check-in and merge, including the required production tag after exact final-main checks. All generated DEV Lua/XML files match the installed archive. Owner accepted the healer layout and Warrior Q; comprehensive native combat/taint and separate PROD/CurseForge-client acceptance remain unclaimed. See [immutable selection](distribution/releases/1.14.26/manifest.json) and [scoped acceptance](distribution/releases/1.14.26/dev-acceptance.json). Require successful test, aggregate and release-1.14.26 checks on exact final main before publication.

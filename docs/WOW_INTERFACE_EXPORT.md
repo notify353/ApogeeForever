@@ -1,3 +1,14 @@
+## Forever 1.60.1.71427 - 2026-12-17
+
+The active wowf product and Wow.exe match build 71427. All 284 tracked
+Forever 16001 references in the refreshed export postdate the executable
+and match their reviewed 71346 hashes. Warrior stance defaults use the
+existing learned spell and secure binding paths.
+
+## Forever 1.60.1.71346 - 2026-12-09
+
+The active wowf product and Wow.exe agree on build 71346. All 283 tracked export files postdate the executable and match their reviewed 71309 hashes, including the native frame definitions and alpha contracts. The fade change removes two frame names and introduces no API calls.
+
 ## Refreshed Forever API verified — 2026-12-05
 
 Owner exported current live Forever1.60.1.71309/interface16001. Product metadata

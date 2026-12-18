@@ -1,3 +1,11 @@
+## Defensive Warrior bindings - 2026-12-10
+
+Forever 1.14.26-dev.2 assigns Shield Slam to Defensive Q and uses Wheel Up to target at any time and attempt Bloodrage, Shield Block and Revenge in combat. Only the Forever Keybinds source pin advances. Chain the checked DEV installation from the December 9 combat fade receipt.
+
+## Combat fade DEV update - 2026-12-09
+
+Forever 1.14.26-dev.1 excludes the player and target frames from combat fade. The four startup notices recognize build 71346. The candidate uses the refreshed live export and chains its checked DEV installation from the December 5 API 71309 receipt.
+
 ## Healer threat and Warrior release selection - 2026-12-05
 
 Owner requests Git integration and CurseForge publication. Immutable Forever1.14.26 selects the exact installed DEV1.14.25-dev.6 runtime and verified71309 authority. Keep tested child commits as merge ancestors. Full current-export candidate validation passed; run selected-release validation, then exact final-main hosted checks before the authorized production tag. Complete public-byte verification after upload. Native combat/taint acceptance remains separate. Existing DEV install and CurseForge-managed PROD stay untouched locally.
