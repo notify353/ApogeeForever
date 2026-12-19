@@ -1,31 +1,31 @@
 {
   "children": [
     {
-      "commit": "4ce687e3d36b2061b5eacc5e48a4223fdcff4510",
+      "commit": "8e7a7541991e06db07a2da4b06c8c53133e9986c",
       "files": {
-        "ApogeeHeals.lua": "6dbb3feff1b1aac4128dfd565178c79bd0ab496278bc2ecbf1638b3bc66de22e",
+        "ApogeeHeals.lua": "a8e038d8e4a539e56e63b4ddbb9fdbe0b9e7b581c2e436dcbcab709361646d97",
         "ApogeeHeals.toc": "7eb9d981ce4f5b6b9151d38e860eb2f1cb2a1ce8b57521f04d393f8e67ab2893",
         "Bindings/Defaults.lua": "0fd0a16ea638f938d8f30695f0c1ddcc2ea72bb2eb513fa102cac2286eb489f1",
-        "Bindings/Runtime.lua": "dd246fb22fa4d8b00098b5ca71da86286e76cee9a4b76fdb84f7f27a9d9effe2",
+        "Bindings/Runtime.lua": "e7636ed1f237fa1af51766d257c8622af229ffbe25447f5c9c8775b9eb029933",
         "Buffs/Catalog.lua": "756b161d4fe38d8e3dd3c01472f8668c0087be1343d15517b53225d14249757b",
         "Buffs/Defaults.lua": "2c99185de55892eacfc43b854f4b53e4485887df991b8a7deb468072e161507d",
         "Buffs/Preferences.lua": "d6f6a648c8782a76c8e1649d07a7bf60767381c64384944a231a9a1394d5f1c2",
         "Buffs/Runtime.lua": "29b3178f6891b8a491dd0f58bcf6c042fbccd6080f203a5610fddbb4990b5127",
         "Buffs/View.lua": "f4bb47955f30a276bdeb8336dd31ef636e3aba59185c2ff22cffe2252ab72270",
-        "CHANGELOG.md": "d210bfe514f5fc5f636722d05a5c26c2d5537a92abf30efd884e89f55c5a1176",
+        "CHANGELOG.md": "e81d3945b5c39107b6457e9db7c7705b82d54ee06d63da67c82b9e17af3f36f3",
         "Cleansing/Runtime.lua": "a30a7ef251ead4294994397e51351c960a6d0fa5438ae7540be793e7c779b483",
         "Core/Access.lua": "7e518d6a5a11f608ca797756f0448e88733b2346821c283812231a47c1ab821e",
         "Core/Client.lua": "b69b9b502ec0371efe3b99a2f8e1637f9a4447870c48f7db85784583d446e248",
         "Core/Storage.lua": "83c48d2ed9293164a497c75b8b8f7b6a4d73c884396b731d9171f80ec8153e33",
         "Core/UnitAPI.lua": "0566e79b4393aefd3d235423f2c28349d07307b956808c4599a402e841c7c73c",
-        "Drinking/Runtime.lua": "fcc10557de5b6d838ffba27c03c2b38bdb763b30dbbdc28a41c845c325345713",
+        "Drinking/Runtime.lua": "05aa743c4390cf66f0c0ce039f7ea1614731811123de959ea2d519dcbcc2c44b",
         "IncomingHeals/View.lua": "cb1a59c9121ab3edef3dffdc6ee13f704c2f71dc5bbd0204a45e994791738d79",
         "LICENSE": "db8f2e7eaca2d2ff00e6ef2eaf351a1a066dfdd76c830c9b4db4c55d3fc15b4b",
         "Media/Textures/ApogeeLogo.png": "6b901741b85c06da51cf281bc437ff86c44ab65428951403ed047298d23fa10e",
         "PartyFrames/Preview.lua": "0a2176b7c54dc67ee3ebc2975b2f9106233b40f3c7dc309871ddb901cf2922a5",
-        "PartyFrames/Runtime.lua": "fce6cf1be7c5337dbf3303bcb73f139ada9660098769dc27799ec5691518db96",
-        "PartyFrames/View.lua": "494380e761067b35a201a170e52e62c48f7b51db854d3d7c2d2214d97088f373",
-        "README.md": "d81980aeddc9dcc1f92773e70ae88944e221225f365dcbdbcdf856c784379a69",
+        "PartyFrames/Runtime.lua": "2260aa85e755e4c3c23255d25197b5e57516b22779c205d8035d473f21213025",
+        "PartyFrames/View.lua": "d063c50c90a0bfa3e54316e4574dba48187676f63001f1ebfd95114c8212bd27",
+        "README.md": "f4c2f88c6ca689ead16cae660081b04693d3fa64ca80b996d088c31211915c90",
         "Threat/Diagnostics.lua": "7c71432508520517e684c604f6eefd3c932ba47f264d4aa83c4171d0c2a0923e",
         "Threat/Model.lua": "629c5313befc4d5e1e43e397a9ec1df4d0469c02e2cf710ea23411be61ada85a",
         "Threat/Runtime.lua": "0183f3524740c04698f96f930b27ed7d338fc15e595595fc36c922099821cfe0",
@@ -33,9 +33,9 @@
         "UI/BindingEditor.lua": "55f651253982a26f9712b96e397dfccc29bb086a99cadb630c2852b739463602",
         "UI/Minimap.lua": "454f14bfbfb1441736c8cf93a9647f6a8d5c132e518ca28e246096500729061d",
         "UI/Settings.lua": "87d6f7a513c4ebba1ade3f118c65ff37d44d89547959a3af49ef00dab9d086bd",
-        "UI/Style.lua": "cc6386184a2a8a8408ded29525fe4c1cc37504b9d602ff6b2c88065a48235e80",
+        "UI/Style.lua": "592b88242ff587681311628630dbda3f68762410b1fa746ef64cb99279938f44",
         "WeaponUpkeep/Runtime.lua": "65a477199fc43442c7d091a1544867c58584511967dd47c8030db260f58fdce1",
-        "docs/API_REFERENCE.md": "0bfbb1eed5f73d516def6b2d3653f93afde3e740fdbbad6a6b3717658aaec250",
+        "docs/API_REFERENCE.md": "69c5b97ba8518880aaf3186835e2b8ef3f3028d2abf391298bcbd857beca30e4",
         "docs/CLASS_SUPPORT.md": "e8190e51cb7cdf7c410437af7a2ec3c6e5e605789eaccc2b6c9c16ea35dba0ff",
         "docs/wow-api-export.json": "50d145f20a1e8566cb6804f666e57c7e573999f09f45475b4e3bd75719411a69"
       },
@@ -224,7 +224,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "c0788003561a037b622a465e14d119e517a778765df46d5b96229b38ceffd5dd",
+  "liveApiEvidenceSha256": "65cd2675d7964553fea4ce334543624a17133c046df64ba2f33de40866a4dd73",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -256,5 +256,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.26-dev.22"
+  "version": "1.14.27-dev.1"
 }

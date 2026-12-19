@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-18
+
+- Forever DEV removes the target-of-target bar in all group modes. The selected target keeps its position and healing clicks.
+
 ## Unreleased - 2026-12-17 release queue maintenance
 
 - Removed the verified 1.14.27 release from the pending validation queue.
