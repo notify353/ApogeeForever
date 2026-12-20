@@ -1,6 +1,10 @@
+## Unreleased - 2026-12-20 release queue maintenance
+
+- Removed the verified 1.14.28 release from the pending validation queue.
+
 ## [1.14.28] - 2026-12-20
 
-- Prepared [Forever 1.14.28](distribution/releases/1.14.28/release-notes.md) with per-character dungeon choices, a single target bar and fewer secure button updates.
+- Published [Forever 1.14.28](distribution/releases/1.14.28/release-notes.md) with per-character dungeon choices, a single target bar and fewer secure button updates. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10478328) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.28) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/50670919795).
 
 ## Unreleased - 2026-12-20
 
