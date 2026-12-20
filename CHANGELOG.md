@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-20
+
+- Forever 1.14.27-dev.5 groups dungeons by suggested level. The feed follows your level until you choose specific dungeons.
+
 ## Unreleased - 2026-12-19
 
 - Forever 1.14.27-dev.4 fixes dungeon matching, saved selections awaiting discovery, and stale picker and whisper clicks.
