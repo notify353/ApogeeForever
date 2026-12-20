@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-19
+
+- Verify the current Forever 71542 export and update the startup notices in Heals, Essentials, Group Alert and Keybinds for 1.14.27-dev.2.
+
 ## Unreleased - 2026-12-18
 
 - Forever DEV removes the target-of-target bar in all group modes. The selected target keeps its position and healing clicks.
