@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-19
 
+- Forever 1.14.27-dev.4 fixes dungeon matching, saved selections awaiting discovery, and stale picker and whisper clicks.
 - Forever 1.14.27-dev.3 adds per-character dungeon selection for chat alerts and official groups, with silent matches for ambiguous requests.
 - Verify the current Forever 71542 export and update the startup notices in Heals, Essentials, Group Alert and Keybinds for 1.14.27-dev.2.
 
