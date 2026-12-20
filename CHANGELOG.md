@@ -1,3 +1,7 @@
+## [1.14.28] - 2026-12-20
+
+- Prepared [Forever 1.14.28](distribution/releases/1.14.28/release-notes.md) with per-character dungeon choices, a single target bar and fewer secure button updates.
+
 ## Unreleased - 2026-12-20
 
 - Forever 1.14.27-dev.7 avoids reinstalling unchanged Keybinds drivers during spellbook updates and combat transitions.

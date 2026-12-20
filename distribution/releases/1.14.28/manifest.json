@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "2c643cfb15ffc1e5c10cc61890f13cb683264dc2a40188cfc532721e937e8178",
+  "authorization": {
+    "basis": "On 2026-12-20 the owner requested check-in, merge and CurseForge deployment of the current Forever changes. This selection uses the installed 1.14.27-dev.7 sources. Live dungeon filtering, healing clicks, combat taint, battleground stability and separate PROD and CurseForge-client acceptance remain unverified. Final production tag approval follows successful checks on merged main.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "ed52ff0337fde3c1285ea61d63e79b1221ec9a4e188296f132298fc81f824106",
+  "packages": {
+    "DEV": "568e86b777f4c3e627cd16da9f73961ed962c91568776b0ef9732c5c2e610321",
+    "PROD": "6f9a26fb4ce026466f0d095181e027c08e23c8ad079edd9e96319bb34a466240"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "e345ab2437752df3ea867ff5b030dcd8a197540d88adfb2a8aa3a8e5600c690e",
+  "target": "forever",
+  "version": "1.14.28"
+}

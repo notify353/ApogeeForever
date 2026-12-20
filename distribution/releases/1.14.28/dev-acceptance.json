@@ -1,0 +1,17 @@
+{
+  "version": "1.14.28",
+  "installedDev": "1.14.27-dev.7",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "568e86b777f4c3e627cd16da9f73961ed962c91568776b0ef9732c5c2e610321",
+    "PROD": "6f9a26fb4ce026466f0d095181e027c08e23c8ad079edd9e96319bb34a466240"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [],
+  "notClaimed": [
+    "In-game dungeon selection and healing clicks",
+    "Live combat taint safety and battleground stability",
+    "Resolution of the reported crashes",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}
