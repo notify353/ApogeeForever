@@ -1,3 +1,23 @@
+## [1.14.28] - 2026-12-20
+
+- Prepared [Forever 1.14.28](distribution/releases/1.14.28/release-notes.md) with per-character dungeon choices, a single target bar and fewer secure button updates.
+
+## Unreleased - 2026-12-20
+
+- Forever 1.14.27-dev.7 avoids reinstalling unchanged Keybinds drivers during spellbook updates and combat transitions.
+- Forever 1.14.27-dev.6 corrects shared dungeon ranges, delayed suggestions, saved choices and official whisper eligibility.
+- Forever 1.14.27-dev.5 groups dungeons by suggested level. The feed follows your level until you choose specific dungeons.
+
+## Unreleased - 2026-12-19
+
+- Forever 1.14.27-dev.4 fixes dungeon matching, saved selections awaiting discovery, and stale picker and whisper clicks.
+- Forever 1.14.27-dev.3 adds per-character dungeon selection for chat alerts and official groups, with silent matches for ambiguous requests.
+- Verify the current Forever 71542 export and update the startup notices in Heals, Essentials, Group Alert and Keybinds for 1.14.27-dev.2.
+
+## Unreleased - 2026-12-18
+
+- Forever DEV removes the target-of-target bar in all group modes. The selected target keeps its position and healing clicks.
+
 ## Unreleased - 2026-12-17 release queue maintenance
 
 - Removed the verified 1.14.27 release from the pending validation queue.

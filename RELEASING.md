@@ -1,3 +1,13 @@
+# Prepared selection - 2026-12-20
+
+Forever **1.14.28** selects [DEV.7 gameplay](distribution/releases/1.14.28/manifest.json)
+for build 71542. All 102 generated DEV Lua/XML files match installed
+1.14.27-dev.7. [Native testing](distribution/releases/1.14.28/dev-acceptance.json)
+remains open, including combat behavior and battleground stability. The owner
+requested check-in, merge and CurseForge deployment. Require successful test,
+aggregate and release-1.14.28 jobs on the exact merged main commit and
+immediate owner approval before tagging and publishing.
+
 # Prepared selection - 2026-12-17
 
 Forever **1.14.27** selects [DEV.22 gameplay](distribution/releases/1.14.27/manifest.json) for build 71427.

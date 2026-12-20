@@ -1,3 +1,11 @@
+## Forever 1.60.1.71542 - 2026-12-19
+
+The active wowf product and Wow.exe agree on build 71542. All 284 tracked
+Forever 16001 files postdate the executable and match the reviewed 71427
+hashes. All 643 Lua files listed by the generated documentation TOC exist.
+The single-target Heals update uses existing contracts. Native combat and
+secure click behavior still require in-game acceptance.
+
 ## Forever 1.60.1.71427 - 2026-12-17
 
 The active wowf product and Wow.exe match build 71427. All 284 tracked
