@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-20
 
+- Forever 1.14.27-dev.7 avoids reinstalling unchanged Keybinds drivers during spellbook updates and combat transitions.
 - Forever 1.14.27-dev.6 corrects shared dungeon ranges, delayed suggestions, saved choices and official whisper eligibility.
 - Forever 1.14.27-dev.5 groups dungeons by suggested level. The feed follows your level until you choose specific dungeons.
 
