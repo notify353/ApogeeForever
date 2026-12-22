@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-21
 
+- Forever 1.14.28-dev.2 shows Intercept's icon and cooldown on Warrior default 3 in Battle and Defensive Stance. Pressing 3 still selects Berserker Stance.
+
 - Forever 1.14.28-dev.1 groups Heals combat updates by unit and reuses unchanged cleanse actions. Keybinds avoids redundant artwork and idle timer updates and guards restricted cooldown data. Battleground testing remains open.
 
 ## Unreleased - 2026-12-20 release queue maintenance
