@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-21
+
+- Forever 1.14.28-dev.1 groups Heals combat updates by unit and reuses unchanged cleanse actions. Keybinds avoids redundant artwork and idle timer updates and guards restricted cooldown data. Battleground testing remains open.
+
 ## Unreleased - 2026-12-20 release queue maintenance
 
 - Removed the verified 1.14.28 release from the pending validation queue.
