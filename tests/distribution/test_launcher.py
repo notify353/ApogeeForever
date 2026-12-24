@@ -29,6 +29,26 @@ class LauncherTests(unittest.TestCase):
         cls.future=d.read_lock(ROOT/'distribution/future-launcher.lock.json')
         cls.payload=era.family_files(cls.era,SOURCES)[0] if os.environ.get('APOGEE_TEST_TARGET')!='forever' else None
 
+    def test_dev_startup_diagnostics(self):
+        files, changes = dual.family_files(self.future, SOURCES, 'DEV')
+        with tempfile.TemporaryDirectory() as folder:
+            m.put(folder, files)
+            subprocess.run(['lua', str(ROOT/'tests/distribution/dev_diagnostics.lua'), folder,
+                            str(FUTURE_CHILDREN/'ApogeeEssentials/tests/launcher_mock.lua')], check=True)
+
+        previous = copy.deepcopy(self.future)
+        digest = previous.pop('devDiagnosticsSha256')
+        target = 'ApogeePartyHealthBarsDev/SharedUI/ApogeeUIDev.lua'
+        self.assertEqual(changes[target]['devDiagnosticsSha256'], digest)
+        plain = dual.family_files(previous, SOURCES, 'DEV')[0]
+        self.assertEqual(files.keys(), plain.keys())
+        self.assertEqual([p for p in files if plain[p] != files[p]], [target])
+        self.assertTrue(files[target].startswith(plain[target]))
+        self.assertEqual(dual.family_files(self.future, SOURCES, 'PROD'),
+                         dual.family_files(previous, SOURCES, 'PROD'))
+        with self.assertRaisesRegex(ValueError, 'DEV diagnostics'):
+            dual.family_files(dict(self.future, devDiagnosticsSha256='0'*64), SOURCES, 'DEV')
+
     def test_current_forever_review_is_quiet_in_generated_clients(self):
         reviewed = self.future['client']['reviewedBuild'].rsplit('.', 1)[-1]
         for family in ('PROD', 'DEV'):

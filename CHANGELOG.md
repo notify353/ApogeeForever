@@ -1,5 +1,6 @@
 ## Unreleased - 2026-12-24
 
+- Forever 1.14.28-dev.8 logs startup and reload milestones in DEV. It requests level 1 taint logging when off, preserves higher levels and prints the verified status once per UI startup.
 - Forever 1.14.28-dev.7 starts Heals at player login to avoid queuing aura callbacks during UI loading. Combat protection and late loading remain supported. Reviewed the fresh Forever 71619 export. Native crash prevention is unverified.
 - Heals, Keybinds, Essentials and Group Alert recognize the reviewed 71619 build at startup. Capability checks remain in place.
 

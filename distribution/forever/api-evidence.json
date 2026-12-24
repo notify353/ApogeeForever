@@ -52,6 +52,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials"
       ],
       "path": "Blizzard_APIDocumentationGenerated/CVarDocumentation.lua",
@@ -253,6 +254,13 @@
     },
     {
       "owners": [
+        "ApogeeForever"
+      ],
+      "path": "Blizzard_APIDocumentationGenerated/LogDocumentation.lua",
+      "sha256": "07d8ce20a7bac353479075f8a615ff62d9676e1396852ac26736db804e115681"
+    },
+    {
+      "owners": [
         "ApogeeStats"
       ],
       "path": "Blizzard_APIDocumentationGenerated/LootHistoryDocumentation.lua",
@@ -342,6 +350,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials"
       ],
       "path": "Blizzard_APIDocumentationGenerated/RestrictedActionsDocumentation.lua",
@@ -410,6 +419,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials",
         "ApogeeGroupAlert",
         "ApogeeHeals",
@@ -421,6 +431,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials",
         "ApogeeHeals"
       ],
@@ -545,6 +556,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeHeals",
         "ApogeeEssentials",
         "ApogeeGroupAlert"

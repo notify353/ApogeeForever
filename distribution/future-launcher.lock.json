@@ -214,6 +214,7 @@
     "reviewedBuild": "1.60.1.71619",
     "version": "1.60.1"
   },
+  "devDiagnosticsSha256": "8ee12a8507fd18be419c797693846e17d1d833422fc3200d2bcfa6f3a19b31ba",
   "futurePackager": {
     "commit": "e50a250f8705041e40f2fa1ddcb280a686d65aa0",
     "mode": "reviewed-only; not executed by offline builder",
@@ -224,7 +225,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "d2245da49d6a69578a6387bf8a27ad1419783bb43e69c7638293f9635f85142f",
+  "liveApiEvidenceSha256": "75570e4e64822bbe09ee9443600f5647f5b1ed02f0c459f3f3aff702b18082ef",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -256,5 +257,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.28-dev.7"
+  "version": "1.14.28-dev.8"
 }
