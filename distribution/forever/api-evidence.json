@@ -2096,10 +2096,10 @@
   "reviewedOn": "2026-12-19",
   "schema": 1,
   "sourcePins": {
-    "ApogeeEssentials": "cf1982ef657135a11769644773953711611467e8",
-    "ApogeeGroupAlert": "1fcecbac3d45de72b8de26f60a70b1e64d270fb2",
+    "ApogeeEssentials": "854d1957a74138957aca1cfad635a2842091bb4d",
+    "ApogeeGroupAlert": "f317ec3ef80cee763ae0025969c15ecd1f30e692",
     "ApogeeHeals": "1bd83c9899ce817f1c704485107b61cf49748a2d",
-    "ApogeeKeybinds": "791e4f51ce4ab58f4044d63dd6340f7a9e9997d4",
+    "ApogeeKeybinds": "c3b73b25d45bc382f65f260ca0d8e638525c250f",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }
 }
