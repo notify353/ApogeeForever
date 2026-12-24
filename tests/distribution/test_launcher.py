@@ -279,6 +279,7 @@ class LauncherTests(unittest.TestCase):
         for target, lock in [('era',self.era), ('forever',self.future)]:
             old=copy.deepcopy(lock); old['supportModules'][0].pop('placement')
             old.pop('runtimePolicy', None) # Model the archived standalone policy explicitly.
+            old.pop('devDiagnosticsSha256', None) # No embedded DEV launcher in that package.
             build=lambda selected: era.family_files(selected,SOURCES)[0] if target=='era' else dual.family_files(selected,SOURCES,'DEV')[0]
             payload, prior=build(lock),build(old)
             self.assertIn('ApogeeUIDev/ApogeeUIDev.toc',prior)

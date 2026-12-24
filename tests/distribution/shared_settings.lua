@@ -11,10 +11,13 @@ local owners = {
 local function noop() end
 local frames, categories, roots, serial
 local function widget(parent, kind, font)
-    local object = {scripts={},children={},parent=parent,kind=kind,font=font,enabled=true}
+    local object = {scripts={},events={},children={},parent=parent,kind=kind,font=font,enabled=true}
     if parent then parent.children[#parent.children+1]=object end
     return setmetatable(object, {__index=function(self, key)
         if key == "SetScript" then return function(_, event, callback) self.scripts[event]=callback end end
+        if key == "RegisterEvent" then return function(_, event) self.events[event]=true end end
+        if key == "UnregisterEvent" then return function(_, event) self.events[event]=nil end end
+        if key == "UnregisterAllEvents" then return function() self.events={} end end
         if key == "CreateTexture" then return function() return widget(self,"Texture") end end
         if key == "CreateFontString" then return function(_,_,_,template) return widget(self,"FontString",template) end end
         if key == "SetText" then return function(_,text) self.text=text end end
@@ -120,12 +123,16 @@ local function load(owner, family, denied, saved, unavailable)
         local support={__ApogeeFamilyAdmission=function() return true end}
         local addonName="ApogeePartyHealthBars"..(family=="DEV" and "Dev" or "")
         local folder=root.."/"..family.."/"..addonName.."/SharedUI/"
+        local first = #frames + 1
         for _,file in ipairs({"Client.lua","Settings.lua",supportName..".lua"}) do
             assert(loadfile(folder..file))(addonName,support)
         end
         if _G[supportName] then
-            local events=frames[#frames]
-            events.scripts.OnEvent(events,"ADDON_LOADED",addonName)
+            -- Dispatch to each subscribed launcher frame, including optional diagnostics.
+            for i=first,#frames do
+                local frame = frames[i]
+                if frame.events.ADDON_LOADED then frame.scripts.OnEvent(frame,"ADDON_LOADED",addonName) end
+            end
             if unavailable then assert(support.failed and not support.ready,"Invalid Settings must fail startup")
             else assert(support.ready,"Valid shared Settings must initialize") end
             assert(not support.button,"Support alone has no launcher")
