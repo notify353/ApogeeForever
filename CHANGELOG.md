@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-24
+
+- Forever 1.14.28-dev.7 starts Heals at player login to avoid queuing aura callbacks during UI loading. Combat protection and late loading remain supported. Reviewed the fresh Forever 71619 export. Native crash prevention is unverified.
+
 ## Unreleased - 2026-12-21
 
 - Forever 1.14.28-dev.6 adds Warrior G for Berserker Stance from Defensive and Berserker Rage in Berserker. G and 3 keep their gray icons and individual countdowns across the stance change.
