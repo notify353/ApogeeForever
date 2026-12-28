@@ -1,6 +1,10 @@
+## Unreleased - 2026-12-27 release queue maintenance
+
+- Removed the verified 1.14.29 release from the pending validation queue.
+
 ## [1.14.29] - 2026-12-27
 
-- Prepared [Forever 1.14.29](distribution/releases/1.14.29/release-notes.md) with automatic dual-spec settings, Warrior stance cooldowns and fewer redundant combat updates.
+- Published [Forever 1.14.29](distribution/releases/1.14.29/release-notes.md) with automatic dual-spec settings, Warrior stance cooldowns and fewer redundant combat updates. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10667791) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.29) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/52212221939).
 
 ## Unreleased - 2026-12-27
 
