@@ -1,3 +1,14 @@
+# Prepared selection - 2026-12-27
+
+Forever **1.14.29** selects [DEV.10 gameplay](distribution/releases/1.14.29/manifest.json)
+for build 71619. All 102 generated DEV Lua/XML files match the installed
+1.14.28-dev.10 files. The public package excludes DEV startup diagnostics.
+[Native testing](distribution/releases/1.14.29/dev-acceptance.json) remains
+open for dual spec and combat. Loading crashes are still under investigation.
+The owner requested CurseForge publication. Require successful test, aggregate
+and release-1.14.29 jobs on the exact merged main commit and immediate
+production-tag approval before publishing.
+
 # Prepared selection - 2026-12-20
 
 Forever **1.14.28** selects [DEV.7 gameplay](distribution/releases/1.14.28/manifest.json)

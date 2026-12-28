@@ -1,3 +1,7 @@
+## [1.14.29] - 2026-12-27
+
+- Prepared [Forever 1.14.29](distribution/releases/1.14.29/release-notes.md) with automatic dual-spec settings, Warrior stance cooldowns and fewer redundant combat updates.
+
 ## Unreleased - 2026-12-27
 
 - Forever 1.14.28-dev.10 fixes delayed dual-spec switching and login recovery in Keybinds and Heals. Switching discards unfinished moves. Both addons preserve unrecognized spec data.
