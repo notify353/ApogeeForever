@@ -1,3 +1,22 @@
+## Unreleased - 2026-12-27
+
+- Forever 1.14.28-dev.10 fixes delayed dual-spec switching and login recovery in Keybinds and Heals. Switching discards unfinished moves. Both addons preserve unrecognized spec data.
+- Forever 1.14.28-dev.9 switches Keybinds and Heals automatically with the active talent group. Existing settings copy once at dual spec unlock. Both specs reset together for the selected addon.
+
+## Unreleased - 2026-12-24
+
+- Forever 1.14.28-dev.8 logs startup and reload milestones in DEV. It requests level 1 taint logging when off, preserves higher levels and prints the verified status once per UI startup.
+- Forever 1.14.28-dev.7 starts Heals at player login to avoid queuing aura callbacks during UI loading. Combat protection and late loading remain supported. Reviewed the fresh Forever 71619 export. Native crash prevention is unverified.
+- Heals, Keybinds, Essentials and Group Alert recognize the reviewed 71619 build at startup. Capability checks remain in place.
+
+## Unreleased - 2026-12-21
+
+- Forever 1.14.28-dev.6 adds Warrior G for Berserker Stance from Defensive and Berserker Rage in Berserker. G and 3 keep their gray icons and individual countdowns across the stance change.
+
+- Forever 1.14.28-dev.2 shows Intercept's icon and cooldown on Warrior default 3 in Battle and Defensive Stance. Pressing 3 still selects Berserker Stance.
+
+- Forever 1.14.28-dev.1 groups Heals combat updates by unit and reuses unchanged cleanse actions. Keybinds avoids redundant artwork and idle timer updates and guards restricted cooldown data. Battleground testing remains open.
+
 ## Unreleased - 2026-12-20 release queue maintenance
 
 - Removed the verified 1.14.28 release from the pending validation queue.

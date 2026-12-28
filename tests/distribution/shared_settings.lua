@@ -1,7 +1,8 @@
 -- Generated modules, mocked native UI. Does not establish live Settings/taint acceptance.
 local root = assert(arg[1])
 local sharedSupport = arg[2] == "launcher"
-local families = arg[3] and {arg[3]} or {"PROD", "DEV"}
+local dualSpec = arg[3] == "--dual-spec"
+local families = arg[3] and not dualSpec and {arg[3]} or {"PROD", "DEV"}
 local owners = {
     {"ApogeeHeals", "UI/Settings.lua", "Heals"},
     {"ApogeeKeybinds", "UI/Settings.lua", "Keybinds"},
@@ -11,10 +12,13 @@ local owners = {
 local function noop() end
 local frames, categories, roots, serial
 local function widget(parent, kind, font)
-    local object = {scripts={},children={},parent=parent,kind=kind,font=font,enabled=true}
+    local object = {scripts={},events={},children={},parent=parent,kind=kind,font=font,enabled=true}
     if parent then parent.children[#parent.children+1]=object end
     return setmetatable(object, {__index=function(self, key)
         if key == "SetScript" then return function(_, event, callback) self.scripts[event]=callback end end
+        if key == "RegisterEvent" then return function(_, event) self.events[event]=true end end
+        if key == "UnregisterEvent" then return function(_, event) self.events[event]=nil end end
+        if key == "UnregisterAllEvents" then return function() self.events={} end end
         if key == "CreateTexture" then return function() return widget(self,"Texture") end end
         if key == "CreateFontString" then return function(_,_,_,template) return widget(self,"FontString",template) end end
         if key == "SetText" then return function(_,text) self.text=text end end
@@ -120,12 +124,16 @@ local function load(owner, family, denied, saved, unavailable)
         local support={__ApogeeFamilyAdmission=function() return true end}
         local addonName="ApogeePartyHealthBars"..(family=="DEV" and "Dev" or "")
         local folder=root.."/"..family.."/"..addonName.."/SharedUI/"
+        local first = #frames + 1
         for _,file in ipairs({"Client.lua","Settings.lua",supportName..".lua"}) do
             assert(loadfile(folder..file))(addonName,support)
         end
         if _G[supportName] then
-            local events=frames[#frames]
-            events.scripts.OnEvent(events,"ADDON_LOADED",addonName)
+            -- Dispatch to each subscribed launcher frame, including optional diagnostics.
+            for i=first,#frames do
+                local frame = frames[i]
+                if frame.events.ADDON_LOADED then frame.scripts.OnEvent(frame,"ADDON_LOADED",addonName) end
+            end
             if unavailable then assert(support.failed and not support.ready,"Invalid Settings must fail startup")
             else assert(support.ready,"Valid shared Settings must initialize") end
             assert(not support.button,"Support alone has no launcher")
@@ -344,6 +352,32 @@ for _,family in ipairs(families) do
         InCombatLockdown=function() return false end
         policy.check.scripts.OnEvent(); assert(policy.check.enabled)
         assert(policy:Set(true))
+        if dualSpec then
+            -- Either consumer can receive the notification first. An old group's
+            -- newer timestamp must never win a conflict in the other group.
+            local primaryA,primaryB=a.db,b.db
+            a.db,a.spec={defaultSpells={enabled=false,time=1,serial=0}},2
+            policy:Apply()
+            assert(not a.db.defaultSpells.enabled and b.db.defaultSpells.enabled)
+            b.db,b.spec={},2
+            policy:Apply()
+            assert(not policy.check:GetChecked() and not b.db.defaultSpells.enabled)
+            assert(policy:Set(true) and policy:Set(false))
+            assert(not a.db.defaultSpells.enabled and not b.db.defaultSpells.enabled)
+            a.db,a.spec=primaryA,1
+            policy:Apply()
+            assert(a.db.defaultSpells.enabled and not b.db.defaultSpells.enabled)
+            b.db,b.spec=primaryB,1
+            policy:Apply()
+            assert(policy.check:GetChecked() and a.db.defaultSpells.enabled and b.db.defaultSpells.enabled)
+            local keybinds=first==2 and a or b
+            keybinds.specPending=true
+            policy:Apply()
+            assert(not policy.check.enabled and not policy:Set(false))
+            keybinds.specPending=nil
+            policy:Apply()
+            assert(policy.check.enabled and policy.check:GetChecked())
+        end
         local stale=a.db.defaultSpells
         -- Toggle the remaining addon while the other is disabled, then rejoin it.
         reset(); local solo=load(owners[other],family,false,b.db)

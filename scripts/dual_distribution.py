@@ -197,6 +197,16 @@ def family_files(lock, sources_root, family):
         marker_meta.pop('X-Curse-Project-ID', None)
     output[marker + '/' + marker + '.toc'] = ''.join('## ' + k + ': ' + v + '\n' for k, v in marker_meta.items()).encode()
     support.add_files(lock, sources_root, family, output, changes, gate, sys.modules[__name__])
+    if family == 'DEV' and 'devDiagnosticsSha256' in lock:
+        # Attach after the admitted launcher registers its own startup handler.
+        # Keep the TOC, child bodies, production and historical selections intact.
+        d.require(support.embedded(lock) and lock.get('runtimePolicy') == 'capabilities-v1',
+                  'DEV diagnostics require the embedded capability master')
+        diagnostics = (d.ROOT / 'distribution/runtime/DevDiagnostics.lua').read_bytes()
+        d.require(d.sha(diagnostics) == lock['devDiagnosticsSha256'], 'DEV diagnostics digest mismatch')
+        target = marker + '/SharedUI/ApogeeUIDev.lua'
+        output[target] += b'\n' + diagnostics
+        changes[target]['devDiagnosticsSha256'] = d.sha(diagnostics)
     output[marker + '/README.md'] = ('# Apogee ' + family + '\n\nDistribution identity only; no runtime or saved data.\n'
                                       'Switch the complete family in AddOns and reload. DEV settings are separate.\n').encode()
     if family == 'PROD':

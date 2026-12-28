@@ -6,10 +6,10 @@
     "flavor": "forever",
     "interface": 16001,
     "product": "wowf",
-    "reviewedBuild": "1.60.1.71542",
+    "reviewedBuild": "1.60.1.71619",
     "version": "1.60.1"
   },
-  "executableSha256": "65d972641a7705338dd034834d046c73e25d0b38113472ad6cac7e03feaed130",
+  "executableSha256": "5cda28855d7bed2f5668f3b40e2c201aa4a725b764b2f3f16189a2316c9fcb59",
   "files": [
     {
       "owners": [
@@ -52,6 +52,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials"
       ],
       "path": "Blizzard_APIDocumentationGenerated/CVarDocumentation.lua",
@@ -253,6 +254,13 @@
     },
     {
       "owners": [
+        "ApogeeForever"
+      ],
+      "path": "Blizzard_APIDocumentationGenerated/LogDocumentation.lua",
+      "sha256": "07d8ce20a7bac353479075f8a615ff62d9676e1396852ac26736db804e115681"
+    },
+    {
+      "owners": [
         "ApogeeStats"
       ],
       "path": "Blizzard_APIDocumentationGenerated/LootHistoryDocumentation.lua",
@@ -342,6 +350,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials"
       ],
       "path": "Blizzard_APIDocumentationGenerated/RestrictedActionsDocumentation.lua",
@@ -410,6 +419,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials",
         "ApogeeGroupAlert",
         "ApogeeHeals",
@@ -421,6 +431,7 @@
     },
     {
       "owners": [
+        "ApogeeForever",
         "ApogeeEssentials",
         "ApogeeHeals"
       ],
@@ -507,6 +518,7 @@
     },
     {
       "owners": [
+        "ApogeeHeals",
         "ApogeeKeybinds"
       ],
       "path": "Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua",
@@ -545,6 +557,8 @@
     },
     {
       "owners": [
+        "ApogeeForever",
+        "ApogeeHeals",
         "ApogeeEssentials",
         "ApogeeGroupAlert"
       ],
@@ -1701,7 +1715,8 @@
     },
     {
       "owners": [
-        "ApogeeHeals"
+        "ApogeeHeals",
+        "ApogeeKeybinds"
       ],
       "path": "Blizzard_PlayerSpells/Camelot/ClassTalents/Blizzard_ClassTalentsFrame.lua",
       "sha256": "033a6b30d23aa3f50ea4f3e980ee624f8e24dc4c8e07e0d64563713230e6a1f1"
@@ -2092,13 +2107,13 @@
     }
   ],
   "nativeAccepted": false,
-  "reviewedOn": "2026-12-19",
+  "reviewedOn": "2026-12-27",
   "schema": 1,
   "sourcePins": {
-    "ApogeeEssentials": "cf1982ef657135a11769644773953711611467e8",
-    "ApogeeGroupAlert": "1fcecbac3d45de72b8de26f60a70b1e64d270fb2",
-    "ApogeeHeals": "b38906bb3bdc95aab54b30562364c2145da2aabb",
-    "ApogeeKeybinds": "9658f32e30110f937a8d327355d4893061ccfd9e",
+    "ApogeeEssentials": "854d1957a74138957aca1cfad635a2842091bb4d",
+    "ApogeeGroupAlert": "f317ec3ef80cee763ae0025969c15ecd1f30e692",
+    "ApogeeHeals": "7327885928460a334d21d958bfb3426c83f4e6c4",
+    "ApogeeKeybinds": "b125f1da3957ab19478c343beb3219a85faf44e6",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
   }
 }

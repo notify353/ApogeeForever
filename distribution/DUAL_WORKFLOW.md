@@ -1,3 +1,24 @@
+## Forever DEV startup diagnostics - 2026-12-24
+
+From 1.14.28-dev.8 the admitted DEV launcher requests `taintLog 1` once
+when WoW reports level 0 and allows the write. Combat defers the request.
+The in-game reminder reads back the level, preserves higher levels and
+reports an off or unavailable setting. WoW owns this client-wide setting.
+Use `/console taintLog 0` to turn it off. The next DEV login or UI reload
+requests level 1 again. PROD leaves the client setting alone.
+
+Look for `Apogee DEV:` in client logs. The launcher sends fixed milestones
+through `C_Log.LogMessage` for loading, login, first world entry and logout.
+The world-entry line distinguishes reloads and lists launcher registrations.
+Registration alone cannot prove a child initialized correctly. Native crashes
+can occur before startup runs or before WoW writes a log. No continuous
+tracing, extra saved variables or chat capture is enabled.
+
+The current Forever lock pins `distribution/runtime/DevDiagnostics.lua`
+by SHA-256. The DEV builder appends it after the shared launcher's existing
+admission and event registration. Historical locks without that pin keep
+their original loading behavior.
+
 ## Defensive Warrior bindings - 2026-12-10
 
 Forever 1.14.26-dev.2 assigns Shield Slam to Defensive Q and uses Wheel Up to target at any time and attempt Bloodrage, Shield Block and Revenge in combat. Only the Forever Keybinds source pin advances. Chain the checked DEV installation from the December 9 combat fade receipt.

@@ -1,3 +1,13 @@
+## Forever 1.60.1.71619 - 2026-12-24
+
+The active wowf product and Wow.exe agree on build 71619. All 284 tracked
+16001 references in the December 23 export postdate the executable and
+match their 71542 hashes. All 643 generated documentation entries are fresh.
+Heals uses IsLoggedIn and PLAYER_LOGIN to start after the pre-login branch
+in Blizzard_AuraContainerUtil.ApplyAccessRestrictions. Late loading still
+checks combat lockdown. No change to Era or historical package authority.
+Native reload timing and crash prevention remain unverified.
+
 ## Forever 1.60.1.71542 - 2026-12-19
 
 The active wowf product and Wow.exe agree on build 71542. All 284 tracked
