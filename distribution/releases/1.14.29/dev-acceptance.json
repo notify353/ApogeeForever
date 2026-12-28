@@ -1,0 +1,17 @@
+{
+  "version": "1.14.29",
+  "installedDev": "1.14.28-dev.10",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "6ba47859a262ba7b0f2cc844fd7ee7e9f6b86979f23970d12077011173b85607",
+    "PROD": "a9f59042a8d91a8d5582cdc1be30562228d5e881f647007216efca124f7fedba"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [],
+  "notClaimed": [
+    "Live talent group changes and restoration of saved settings",
+    "Warrior stance changes, healing clicks and combat taint safety",
+    "Resolution of loading-screen crashes",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}

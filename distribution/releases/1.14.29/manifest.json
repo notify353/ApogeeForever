@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "596da5129f589c0189e480825bc26f8d4eb883f85c88b5f45ad45057ab6640d4",
+  "authorization": {
+    "basis": "The owner requested CurseForge deployment of the latest merged Forever changes on December 27, 2026. This selects DEV.10 gameplay for build 71619. Live dual-spec switching, combat safety, crash resolution and separate PROD and CurseForge-client testing remain unverified. Final tag approval follows successful checks on the merged commit.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "225b4ad318c1b84545bb361c6abff11c139717ce5b2e01e28b67170ac7d050c9",
+  "packages": {
+    "DEV": "6ba47859a262ba7b0f2cc844fd7ee7e9f6b86979f23970d12077011173b85607",
+    "PROD": "a9f59042a8d91a8d5582cdc1be30562228d5e881f647007216efca124f7fedba"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "6a1507840e4269afe0cf435f54293ab040ffdcb516537b1a505b959c7df8c79c",
+  "target": "forever",
+  "version": "1.14.29"
+}
