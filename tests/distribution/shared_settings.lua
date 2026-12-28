@@ -1,7 +1,8 @@
 -- Generated modules, mocked native UI. Does not establish live Settings/taint acceptance.
 local root = assert(arg[1])
 local sharedSupport = arg[2] == "launcher"
-local families = arg[3] and {arg[3]} or {"PROD", "DEV"}
+local dualSpec = arg[3] == "--dual-spec"
+local families = arg[3] and not dualSpec and {arg[3]} or {"PROD", "DEV"}
 local owners = {
     {"ApogeeHeals", "UI/Settings.lua", "Heals"},
     {"ApogeeKeybinds", "UI/Settings.lua", "Keybinds"},
@@ -351,6 +352,32 @@ for _,family in ipairs(families) do
         InCombatLockdown=function() return false end
         policy.check.scripts.OnEvent(); assert(policy.check.enabled)
         assert(policy:Set(true))
+        if dualSpec then
+            -- Either consumer can receive the notification first. An old group's
+            -- newer timestamp must never win a conflict in the other group.
+            local primaryA,primaryB=a.db,b.db
+            a.db,a.spec={defaultSpells={enabled=false,time=1,serial=0}},2
+            policy:Apply()
+            assert(not a.db.defaultSpells.enabled and b.db.defaultSpells.enabled)
+            b.db,b.spec={},2
+            policy:Apply()
+            assert(not policy.check:GetChecked() and not b.db.defaultSpells.enabled)
+            assert(policy:Set(true) and policy:Set(false))
+            assert(not a.db.defaultSpells.enabled and not b.db.defaultSpells.enabled)
+            a.db,a.spec=primaryA,1
+            policy:Apply()
+            assert(a.db.defaultSpells.enabled and not b.db.defaultSpells.enabled)
+            b.db,b.spec=primaryB,1
+            policy:Apply()
+            assert(policy.check:GetChecked() and a.db.defaultSpells.enabled and b.db.defaultSpells.enabled)
+            local keybinds=first==2 and a or b
+            keybinds.specPending=true
+            policy:Apply()
+            assert(not policy.check.enabled and not policy:Set(false))
+            keybinds.specPending=nil
+            policy:Apply()
+            assert(policy.check.enabled and policy.check:GetChecked())
+        end
         local stale=a.db.defaultSpells
         -- Toggle the remaining addon while the other is disabled, then rejoin it.
         reset(); local solo=load(owners[other],family,false,b.db)

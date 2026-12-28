@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-27
+
+- Forever 1.14.28-dev.9 switches Keybinds and Heals automatically with the active talent group. Existing settings copy once at dual spec unlock. Both specs reset together for the selected addon.
+
 ## Unreleased - 2026-12-24
 
 - Forever 1.14.28-dev.8 logs startup and reload milestones in DEV. It requests level 1 taint logging when off, preserves higher levels and prints the verified status once per UI startup.
