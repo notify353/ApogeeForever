@@ -173,26 +173,26 @@
       "version": "0.1.0"
     },
     {
-      "commit": "931521af8b6c0d91ba5a5069359917297e821e72",
+      "commit": "9ec605e31fd0a83bc43d09f68c26fd5038eed121",
       "files": {
         "ApogeeStats.lua": "5497e38a3ba202145af8aff38a7e5257152abf1872ee586b7964ba581d9c490c",
         "ApogeeStats.toc": "0b579d5359905f5c4bb081d3ae8fa893b55cb4ca6d7ab8de04e73228d6fe4585",
         "Auction/Browse.lua": "0fd528578e85373a53771eca592d1e7f03f516e7932584ca813a244caf844e62",
         "Auction/Queue.lua": "81a325a76eaba1e20cec50f1c268d23affb373bdd5e736af5100a8873de7c7be",
-        "CHANGELOG.md": "dfb1fa6630ff9558974e3c23f9a8c3776f2db1d4008d68006ca8822e724579f3",
+        "CHANGELOG.md": "f53959ecaa3d36b41b467beb066632cf7ef57a6f7c926b1943a348a6c7d2d0de",
         "Core/Items.lua": "e4e54e9b93bb9c6e74d403e9df2270ec5d5b302651044d903f36a0ac8c1a99c2",
         "Core/Rules.lua": "f400f1f60970359a96b0d3ec323cff393d1812dffe7c315e9ca328f6efa3f61a",
         "Era/README.md": "61a5ce53d974568cf7fa5330c6ce7e2a6a0b5649d96fb677111fa43c6df2919f",
         "LICENSE": "db8f2e7eaca2d2ff00e6ef2eaf351a1a066dfdd76c830c9b4db4c55d3fc15b4b",
-        "Loot/Model.lua": "512ecdd0b76e87be8ed34b39f33ef9626769b8ebf0e9ed2bc7821d1ceb7d68fd",
-        "Loot/Preview.lua": "21105b1905681873baf3504e5b394c8ab71465612804fb79ab6b11f876067713",
+        "Loot/Model.lua": "c064a9d71fa6cf0184bc8074f80db078dfb8b11b5f64872aad78398894876603",
+        "Loot/Preview.lua": "0c8192ca6fca4ff81eb665cab770dde1597b052c577f2e84640e6465a2f9e4c0",
         "Loot/Runtime.lua": "9020603695285b254c34275bf843031711303763c8461264d036547ca343954f",
-        "Loot/View.lua": "534240fde7308e2e16c0daa6bd95aefb50330380f720f4fb3ec7c1048d8c0a26",
+        "Loot/View.lua": "8b160f76f1875239ef7d17ac671d72ed8fad7a9df1ef5bce9821be443e6c6f48",
         "Media/Textures/ApogeeLogo.png": "6b901741b85c06da51cf281bc437ff86c44ab65428951403ed047298d23fa10e",
-        "README.md": "eb4a0b23756af65345880ff94ab99d53130bae4cbac30e1848a0a3235e9e7429",
+        "README.md": "50c9e097bdd254e2e941dcabbf0b7d6bd0cd28e00ac67298e8fa1f5aa7dd4167",
         "docs/CLASS_ROLE_REFERENCE.md": "1490c9ccc5da3ac4884cd7d0ddc041fc355500ec1d9aae6146f5884632bd280d",
-        "docs/LOOT_API.md": "d0afd58665149db7058e705848c28f4a68314564eaa41aa6a6c93cc476dd794b",
-        "docs/NATIVE_ACCEPTANCE.md": "783a70dddd42ce56a356becf4aa5a820ad8a0667d3dd84c063935ef50d001673"
+        "docs/LOOT_API.md": "3e3f26853559eaf9445e5e369f413c273cf074425dd04190d4c65766670c0533",
+        "docs/NATIVE_ACCEPTANCE.md": "89ad3c3556996adbcd5270037f1f8cba99ae19b7c0d8040af8553e81e3ee4ac8"
       },
       "name": "ApogeeStats",
       "repository": "https://github.com/notify353/ApogeeStats.git",
@@ -225,7 +225,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "fb2c2626a1a28a46dddadd93eb3897532293819f86728096fda9790046c857b6",
+  "liveApiEvidenceSha256": "f3583316f4602c74ea0f0e35ec510fe285ba0fe08c9d33116654a6279a01b363",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -257,5 +257,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.29-dev.2"
+  "version": "1.14.29-dev.3"
 }

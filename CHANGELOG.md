@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-30
 
+- Forever loot shows party names once, keeps player columns across replacements and highlights confirmed wins in gold. Crowded rosters use wrapped names.
+
 - Refresh dungeon suggestions on View and use matching level ranges for chat headings and listing order. Connect Sunken Temple and Stratholme wording to live activities.
 
 - GroupAlert shows matching destinations and both offered support roles, flags solo players below the suggested range and retries missing dungeon names after login.
