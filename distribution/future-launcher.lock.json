@@ -173,21 +173,21 @@
       "version": "0.1.0"
     },
     {
-      "commit": "9ec605e31fd0a83bc43d09f68c26fd5038eed121",
+      "commit": "095431456e20880acbeb2ef31ac81a998b66a41e",
       "files": {
         "ApogeeStats.lua": "5497e38a3ba202145af8aff38a7e5257152abf1872ee586b7964ba581d9c490c",
         "ApogeeStats.toc": "0b579d5359905f5c4bb081d3ae8fa893b55cb4ca6d7ab8de04e73228d6fe4585",
         "Auction/Browse.lua": "0fd528578e85373a53771eca592d1e7f03f516e7932584ca813a244caf844e62",
         "Auction/Queue.lua": "81a325a76eaba1e20cec50f1c268d23affb373bdd5e736af5100a8873de7c7be",
-        "CHANGELOG.md": "f53959ecaa3d36b41b467beb066632cf7ef57a6f7c926b1943a348a6c7d2d0de",
+        "CHANGELOG.md": "c699817d33ac612e73f9ba994c959917edf373e52724bf1b6203b427ad0f3ee5",
         "Core/Items.lua": "e4e54e9b93bb9c6e74d403e9df2270ec5d5b302651044d903f36a0ac8c1a99c2",
         "Core/Rules.lua": "f400f1f60970359a96b0d3ec323cff393d1812dffe7c315e9ca328f6efa3f61a",
         "Era/README.md": "61a5ce53d974568cf7fa5330c6ce7e2a6a0b5649d96fb677111fa43c6df2919f",
         "LICENSE": "db8f2e7eaca2d2ff00e6ef2eaf351a1a066dfdd76c830c9b4db4c55d3fc15b4b",
-        "Loot/Model.lua": "c064a9d71fa6cf0184bc8074f80db078dfb8b11b5f64872aad78398894876603",
+        "Loot/Model.lua": "0570128a648f572fdf610d6333e47879f57894a5b3105661e2af8327abef8661",
         "Loot/Preview.lua": "0c8192ca6fca4ff81eb665cab770dde1597b052c577f2e84640e6465a2f9e4c0",
-        "Loot/Runtime.lua": "9020603695285b254c34275bf843031711303763c8461264d036547ca343954f",
-        "Loot/View.lua": "8b160f76f1875239ef7d17ac671d72ed8fad7a9df1ef5bce9821be443e6c6f48",
+        "Loot/Runtime.lua": "c50e67490ff40cfd283299f80c1fdc4cb01bbad11278c6792c7a2ad9a5714848",
+        "Loot/View.lua": "874874c69ea1dfb5db58fd32e9ef686513894d05c6aeb25f5e7038b688b096da",
         "Media/Textures/ApogeeLogo.png": "6b901741b85c06da51cf281bc437ff86c44ab65428951403ed047298d23fa10e",
         "README.md": "50c9e097bdd254e2e941dcabbf0b7d6bd0cd28e00ac67298e8fa1f5aa7dd4167",
         "docs/CLASS_ROLE_REFERENCE.md": "1490c9ccc5da3ac4884cd7d0ddc041fc355500ec1d9aae6146f5884632bd280d",
@@ -225,7 +225,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "f3583316f4602c74ea0f0e35ec510fe285ba0fe08c9d33116654a6279a01b363",
+  "liveApiEvidenceSha256": "a4ba71d7e999a965bfe452deb6ae3a04580376547bb16df6276b162d4d29f4f0",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -257,5 +257,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.29-dev.3"
+  "version": "1.14.29-dev.4"
 }

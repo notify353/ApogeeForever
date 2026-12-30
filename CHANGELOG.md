@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-30
 
+- Keep loot tracking active during temporary item or clock failures. Protect restored rolls from party changes and reduce work when scrolling or resizing the loot panel.
+
 - Forever loot shows party names once, keeps player columns across replacements and highlights confirmed wins in gold. Crowded rosters use wrapped names.
 
 - Refresh dungeon suggestions on View and use matching level ranges for chat headings and listing order. Connect Sunken Temple and Stratholme wording to live activities.
