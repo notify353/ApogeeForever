@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-30
+
+- GroupAlert shows matching destinations and both offered support roles, flags solo players below the suggested range and retries missing dungeon names after login.
+
 ## Unreleased - 2026-12-27 release queue maintenance
 
 - Removed the verified 1.14.29 release from the pending validation queue.

@@ -2107,11 +2107,11 @@
     }
   ],
   "nativeAccepted": false,
-  "reviewedOn": "2026-12-27",
+  "reviewedOn": "2026-12-30",
   "schema": 1,
   "sourcePins": {
     "ApogeeEssentials": "854d1957a74138957aca1cfad635a2842091bb4d",
-    "ApogeeGroupAlert": "f317ec3ef80cee763ae0025969c15ecd1f30e692",
+    "ApogeeGroupAlert": "841b0f5313645632a0ec730eb19d5cb460bc76c4",
     "ApogeeHeals": "7327885928460a334d21d958bfb3426c83f4e6c4",
     "ApogeeKeybinds": "b125f1da3957ab19478c343beb3219a85faf44e6",
     "ApogeeStats": "931521af8b6c0d91ba5a5069359917297e821e72"
