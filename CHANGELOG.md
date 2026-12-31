@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-31
 
+- Keep the last 50 completed loot rolls in History. Active rolls stay separate.
+
 - Reduce tank threat work during large pulls and sustained combat while keeping all visible warnings current.
 
 - Reduce repeated loot lookups and keep History steady during live votes. Fix stale scrolling, interrupted resizing and idle timer recovery.
