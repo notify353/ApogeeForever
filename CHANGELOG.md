@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-31
 
+- Show enemy health in cyan inside each tank threat row. The same line shows amber progress during timed casts and channels.
+
 - Keep confirmed totems out of the tank threat stack and waiting list. Enemies with an unknown creature type remain eligible.
 
 - Removed the verified 1.14.31 release from the pending validation queue.
