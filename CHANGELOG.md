@@ -1,3 +1,7 @@
+## Unreleased - Forever 1.14.30 preparation
+
+- Queued [Forever 1.14.30](distribution/releases/1.14.30/release-notes.md) for validation with the dungeon and loot updates from DEV.6.
+
 ## Unreleased - 2026-12-30
 
 - Check for BoE warnings as soon as a roll opens and avoid rebuilding the loot panel when item details arrive.

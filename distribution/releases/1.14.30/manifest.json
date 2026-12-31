@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "9c8f3d938b460c696953f6b67a6a113dbfb28c04b86a508b0a8116f1daca83e5",
+  "authorization": {
+    "basis": "On December 30, 2026 the owner approved preparation and checked integration of Forever 1.14.30 from DEV.6, with live dungeon and loot testing incomplete. This selection does not authorize a production tag or publication.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "6c445e98193f6bfa5e85ed8721028ab1b8a59ae960a5efa5c3e1ad0888bce5f4",
+  "packages": {
+    "DEV": "1cc16b87c6d7945f8dc941bbc6d8a573b898ee8379bfd98c7c1e836f81b3cda0",
+    "PROD": "2adc210e33859cfeb5a91ba7528ae1f959e9d1faf114829e458bd98659905530"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "726096e5fd8e1bb5f20bf2ac740287de6c408f87149d5bae5c53d985925fb0db",
+  "target": "forever",
+  "version": "1.14.30"
+}
