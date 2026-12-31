@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-31
 
+- Fix full threat stacks skipping newly engaged enemies or leaving a vacancy during a combat update.
+
 - Keep the last 50 completed loot rolls in History. Active rolls stay separate.
 
 - Reduce tank threat work during large pulls and sustained combat while keeping all visible warnings current.

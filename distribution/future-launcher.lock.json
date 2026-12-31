@@ -1,7 +1,7 @@
 {
   "children": [
     {
-      "commit": "6f69e339722b9e8ec1552a7c9aa001b211c4b7dd",
+      "commit": "a3259e28b255df392f5d883806c85917191ae0ce",
       "files": {
         "ApogeeHeals.lua": "b3384877739e13e6967a61091be0a637a192a4590efef658d6d977868f979642",
         "ApogeeHeals.toc": "7eb9d981ce4f5b6b9151d38e860eb2f1cb2a1ce8b57521f04d393f8e67ab2893",
@@ -12,7 +12,7 @@
         "Buffs/Preferences.lua": "4bdf1a2635761af6fc93a2357d75ddb422ae641559ffb35215797df177160a31",
         "Buffs/Runtime.lua": "7145fdcdd77771f62babe1acdfa41cd2d3d4e059faf5e85028b1f05e1cec59b9",
         "Buffs/View.lua": "f4bb47955f30a276bdeb8336dd31ef636e3aba59185c2ff22cffe2252ab72270",
-        "CHANGELOG.md": "e9c001747f2328038f5b4625d17f8b93a5e10bde5976e3ebf027d3db72f7878e",
+        "CHANGELOG.md": "c8c24fbbe20a03f251cd97fa37de471212385fb5cc6e35c260292d6d35da1537",
         "Cleansing/Runtime.lua": "12fccd45d9ee60a2fafe7d3ef55b54d59829f5c646aadc1dfa918fc5da41cef6",
         "Core/Access.lua": "7e518d6a5a11f608ca797756f0448e88733b2346821c283812231a47c1ab821e",
         "Core/Client.lua": "8b90185205c69b2f200f9c756edaf2b84b050dd3f670d909f1a9b0b84c1468a9",
@@ -28,7 +28,7 @@
         "README.md": "1bb5de5d65796770d808707cf267ded039380bf0882def85e9ca80a24a49980d",
         "Threat/Diagnostics.lua": "7c71432508520517e684c604f6eefd3c932ba47f264d4aa83c4171d0c2a0923e",
         "Threat/Model.lua": "b06847ff00ae1e74cad9289a59d03008e427e6149e70005e0a6c90a52e0fcfc4",
-        "Threat/Runtime.lua": "8f0c181067ccd8a430711d8b13588d6895dcc2087d2d8ae600568597b5c6ccef",
+        "Threat/Runtime.lua": "b6f7353038c781acf6a95743baefd4a3e93c5037d2daf35c7d884cbac3117968",
         "Threat/View.lua": "6284308ad6fba6a779c067f073c7b7e962976e6b0d91d2f07a0993041185d7a5",
         "UI/BindingEditor.lua": "0d260476c5b0efa35f850c103e9f31c5ca0f9c87f934f097e1445f63c2e4d666",
         "UI/Minimap.lua": "ce9cbd024c02d617c2bf78518352dd62966fcf0ea25e28c04f7b907584a426b5",
@@ -225,7 +225,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "795c347137a8e12450d894ae2646441a4515458975a0ec071368769ed8d2308a",
+  "liveApiEvidenceSha256": "b719fc0fa5230ab00c5439b0a8d04cd115f37b1cff28201d61a1fb08c73e3839",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -257,5 +257,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.30-dev.4"
+  "version": "1.14.30-dev.5"
 }
