@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "ea627ca83cd11b143fd304affc7a23e5ffdac4b3e8d2e7cc91d147e72ec8a3fd",
+  "authorization": {
+    "basis": "On December 31, 2026 the owner requested deployment of all latest merged changes to CurseForge. Forever 1.14.31 selects DEV.7 with in-game loot and tank threat testing incomplete. The production tag requires separate final approval.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "e50385a6fba323fd899ea6df84115846c95a43b63cb5d426f0f054a04a4b7bb4",
+  "packages": {
+    "DEV": "c90ee9d7a1d4e80b59e783705eae12ad044e4b5dfcbf2e6f9a7bcb848a1decbf",
+    "PROD": "e94d0bf035c5ac9465147f8ce175ca00a05cf08f59c38fb83754da6ebd510068"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "cc69cba36238a6430984a365dc2c33c57176f058d5c8b8a0441db20c2e91131e",
+  "target": "forever",
+  "version": "1.14.31"
+}

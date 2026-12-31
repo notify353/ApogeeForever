@@ -1,3 +1,13 @@
+# Prepared selection - 2026-12-31
+
+[Forever 1.14.31](distribution/releases/1.14.31/manifest.json) selects
+1.14.30-dev.7 for build 71619. All 102 Lua/XML files in each family match
+the validated candidate. [Native checks](distribution/releases/1.14.31/dev-acceptance.json)
+remain open for loot timing, History after reload and threat during large pulls.
+The owner requested CurseForge deployment and approved checked integration.
+Require successful test, aggregate and release-1.14.31 checks on merged main
+and separate approval for the production tag.
+
 # Prepared selection - 2026-12-30
 
 [Forever 1.14.30](distribution/releases/1.14.30/manifest.json) selects

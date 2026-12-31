@@ -1,3 +1,7 @@
+## Unreleased - Forever 1.14.31 preparation
+
+- Queued [Forever 1.14.31](distribution/releases/1.14.31/release-notes.md) for validation with the loot History and tank threat updates from DEV.7.
+
 ## Unreleased - 2026-12-31
 
 - Skip retired loot votes on refresh, restore fewer rosters from large saves
