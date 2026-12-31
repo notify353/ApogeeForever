@@ -1,6 +1,10 @@
-## Unreleased - Forever 1.14.33 preparation
+## Unreleased - 2026-12-31 release queue maintenance
 
-- Queued [Forever 1.14.33](distribution/releases/1.14.33/release-notes.md) for validation with 4 px tank HUD health and spell progress bars.
+- Removed the verified 1.14.33 release from the pending validation queue.
+
+## [1.14.33] - 2026-12-31
+
+- [Forever 1.14.33](distribution/releases/1.14.33/release-notes.md) doubles the tank HUD health and spell progress bars to 4 px without changing row size. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10784072) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.33) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/53056641105).
 
 ## Unreleased - 2026-12-31 release queue maintenance
 
