@@ -1,6 +1,6 @@
-## Unreleased - 2026-12-31
+## Unreleased - Forever 1.14.33 preparation
 
-- Increase tank HUD health and spell progress bars to 4 px for better visibility.
+- Queued [Forever 1.14.33](distribution/releases/1.14.33/release-notes.md) for validation with 4 px tank HUD health and spell progress bars.
 
 ## Unreleased - 2026-12-31 release queue maintenance
 
