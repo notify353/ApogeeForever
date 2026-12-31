@@ -1,4 +1,6 @@
-## Unreleased - 2026-12-31 release queue maintenance
+## Unreleased - 2026-12-31
+
+- Keep confirmed totems out of the tank threat stack and waiting list. Enemies with an unknown creature type remain eligible.
 
 - Removed the verified 1.14.31 release from the pending validation queue.
 
