@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-31
 
+- Clarify how Heals handles threat events, assigns rows and updates target markers.
+
 - Fix full threat stacks skipping newly engaged enemies or leaving a vacancy during a combat update.
 
 - Keep the last 50 completed loot rolls in History. Active rolls stay separate.
