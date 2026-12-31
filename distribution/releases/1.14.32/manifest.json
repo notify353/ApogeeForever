@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "d3171cd04d13264fabd2da213b7ea48a87735d5eee553167dcc4e4383568cc72",
+  "authorization": {
+    "basis": "On December 31, 2026 the owner explicitly requested integration into the latest code and deployment to CurseForge without further approval prompts. This Forever release selects the validated tank HUD changes from 1.14.31-dev.3. Native combat testing remains open.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "90a1bfa8d4ee0456a795ae0f69a98e8f2294ee33927cc64dfd12fd63c1ac4042",
+  "packages": {
+    "DEV": "1d2e53db4baf3a0db608a08b11c30aef77842b9f422e7f6f6f4b3e6e9817cd53",
+    "PROD": "a60c66ad9ec7e0a4763afd750e7012e4b953c220a6660c36e4d6e43d0ffc0c28"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "2a720219d0bd7212be7c6594d195b733380ec26cc575c08f0206027f226b3570",
+  "target": "forever",
+  "version": "1.14.32"
+}

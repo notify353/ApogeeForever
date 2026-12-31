@@ -1,3 +1,7 @@
+## Unreleased - Forever 1.14.32 preparation
+
+- Queued [Forever 1.14.32](distribution/releases/1.14.32/release-notes.md) for validation with the tank HUD changes from DEV.3.
+
 ## Unreleased - 2026-12-31
 
 - Fix missed tank HUD casts and channels when spell details arrive late or WoW hides the name and omits the cast ID. Reduce repeated work in the demo.
