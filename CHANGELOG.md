@@ -1,6 +1,10 @@
-## Unreleased - Forever 1.14.31 preparation
+## Unreleased - 2026-12-31 release queue maintenance
 
-- Queued [Forever 1.14.31](distribution/releases/1.14.31/release-notes.md) for validation with the loot History and tank threat updates from DEV.7.
+- Removed the verified 1.14.31 release from the pending validation queue.
+
+## [1.14.31] - 2026-12-31
+
+- Published [Forever 1.14.31](distribution/releases/1.14.31/release-notes.md) with separate active rolls and loot History, a 50-result limit and tank threat fixes for large pulls. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10774524) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.31) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/52993609486).
 
 ## Unreleased - 2026-12-31
 
