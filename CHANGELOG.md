@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-31
+
+- Increase tank HUD health and spell progress bars to 4 px for better visibility.
+
 ## Unreleased - 2026-12-31 release queue maintenance
 
 - Removed the verified 1.14.32 release from the pending validation queue.
