@@ -1,5 +1,8 @@
 ## Unreleased - 2026-12-31
 
+- Skip retired loot votes on refresh, restore fewer rosters from large saves
+  and preserve verified winners when choice details are damaged.
+
 - Clarify how Heals handles threat events, assigns rows and updates target markers.
 
 - Fix full threat stacks skipping newly engaged enemies or leaving a vacancy during a combat update.
