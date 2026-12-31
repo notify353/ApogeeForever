@@ -1,3 +1,12 @@
+# Prepared selection - 2026-12-30
+
+[Forever 1.14.30](distribution/releases/1.14.30/manifest.json) selects
+1.14.29-dev.6 for build 71619. All 102 Lua/XML files in each family match
+the corresponding validated candidate. [Native checks](distribution/releases/1.14.30/dev-acceptance.json)
+remain open for dungeon listings and loot timing. The owner approved
+preparation and integration. Require successful test, aggregate and
+release-1.14.30 jobs on merged main and separate production tag approval.
+
 # Prepared selection - 2026-12-27
 
 Forever **1.14.29** selects [DEV.10 gameplay](distribution/releases/1.14.29/manifest.json)

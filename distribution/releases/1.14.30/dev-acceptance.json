@@ -1,0 +1,17 @@
+{
+  "version": "1.14.30",
+  "installedDev": "1.14.29-dev.6",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "1cc16b87c6d7945f8dc941bbc6d8a573b898ee8379bfd98c7c1e836f81b3cda0",
+    "PROD": "2adc210e33859cfeb5a91ba7528ae1f959e9d1faf114829e458bd98659905530"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [],
+  "notClaimed": [
+    "Live dungeon suggestions and listing behavior",
+    "Live loot timing and performance with cached and uncached items",
+    "Resolution of loading-screen crashes",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}
