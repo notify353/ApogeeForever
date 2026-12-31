@@ -1,14 +1,14 @@
-## Unreleased - Forever 1.14.32 preparation
+## Unreleased - 2026-12-31 release queue maintenance
 
-- Queued [Forever 1.14.32](distribution/releases/1.14.32/release-notes.md) for validation with the tank HUD changes from DEV.3.
+- Removed the verified 1.14.32 release from the pending validation queue.
 
-## Unreleased - 2026-12-31
+## [1.14.32] - 2026-12-31
 
-- Fix missed tank HUD casts and channels when spell details arrive late or WoW hides the name and omits the cast ID. Reduce repeated work in the demo.
+- Published [Forever 1.14.32](distribution/releases/1.14.32/release-notes.md). The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10777484) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.32) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/53011605590).
+- Each tank threat row shows enemy health in cyan. Timed casts and channels temporarily replace the same line with amber progress. The HUD handles late spell details, hidden names and missing cast IDs.
+- Confirmed totems no longer occupy a row or a waiting slot. Enemies with an unknown creature type remain eligible.
 
-- Show enemy health in cyan inside each tank threat row. The same line shows amber progress during timed casts and channels.
-
-- Keep confirmed totems out of the tank threat stack and waiting list. Enemies with an unknown creature type remain eligible.
+## Unreleased - 2026-12-31 release queue maintenance
 
 - Removed the verified 1.14.31 release from the pending validation queue.
 
