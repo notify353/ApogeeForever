@@ -210,7 +210,8 @@
     },
     {
       "owners": [
-        "ApogeeHeals"
+        "ApogeeHeals",
+        "ApogeeStats"
       ],
       "path": "Blizzard_APIDocumentationGenerated/ItemConstantsDocumentation.lua",
       "sha256": "ae3b654c4d551234e97562552e6aeb9736672f2458945efe19645b387f4b092e"
@@ -258,6 +259,13 @@
       ],
       "path": "Blizzard_APIDocumentationGenerated/LogDocumentation.lua",
       "sha256": "07d8ce20a7bac353479075f8a615ff62d9676e1396852ac26736db804e115681"
+    },
+    {
+      "owners": [
+        "ApogeeStats"
+      ],
+      "path": "Blizzard_APIDocumentationGenerated/LootDocumentation.lua",
+      "sha256": "09a2ad19fb155772d17c33fc0fea4cfb63f867ad96de4e1b9472d436b65cda01"
     },
     {
       "owners": [
@@ -2114,6 +2122,6 @@
     "ApogeeGroupAlert": "c0ad6e7972784e05a77848e73bba11c5bca1ef99",
     "ApogeeHeals": "7327885928460a334d21d958bfb3426c83f4e6c4",
     "ApogeeKeybinds": "b125f1da3957ab19478c343beb3219a85faf44e6",
-    "ApogeeStats": "095431456e20880acbeb2ef31ac81a998b66a41e"
+    "ApogeeStats": "52989823c0a75dbfecc40694c7d4905bc773880e"
   }
 }

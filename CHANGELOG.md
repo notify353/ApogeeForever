@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-30
 
+- Highlight confirmed Bind on Equip items in gold until you roll or pass in Forever. Preview the warning in the loot UI test.
+
 - Keep loot tracking active during temporary item or clock failures. Protect restored rolls from party changes and reduce work when scrolling or resizing the loot panel.
 
 - Forever loot shows party names once, keeps player columns across replacements and highlights confirmed wins in gold. Crowded rosters use wrapped names.
