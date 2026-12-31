@@ -1,3 +1,7 @@
+## Unreleased - Forever 1.14.33 preparation
+
+- Queued [Forever 1.14.33](distribution/releases/1.14.33/release-notes.md) for validation with 4 px tank HUD health and spell progress bars.
+
 ## Unreleased - 2026-12-31 release queue maintenance
 
 - Removed the verified 1.14.32 release from the pending validation queue.

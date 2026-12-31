@@ -1,5 +1,16 @@
 # Prepared selection - 2026-12-31
 
+[Forever 1.14.33](distribution/releases/1.14.33/manifest.json) selects
+1.14.32-dev.1 for build 71619. Each family's 102 Lua/XML files match
+its validated candidate. Only the tank HUD view changed since 1.14.32.
+[In-game visibility](distribution/releases/1.14.33/dev-acceptance.json)
+at different UI scales remains unverified. The owner requested integration
+and CurseForge deployment without further prompts. Require successful test,
+aggregate and release-1.14.33 checks on the exact merged main commit before
+publishing the production tag.
+
+# Prepared selection - 2026-12-31
+
 [Forever 1.14.32](distribution/releases/1.14.32/manifest.json) selects
 1.14.31-dev.3 for build 71619. All 102 Lua/XML files in each family match
 the validated candidate. [Native checks](distribution/releases/1.14.32/dev-acceptance.json)

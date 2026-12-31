@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "f8ecd06b98d6ab1a77df1ed007cddac14a67b9543fe026245978d62a767cbe32",
+  "authorization": {
+    "basis": "On December 31, 2026 the owner explicitly requested merging the 4 px HUD change and deploying it to CurseForge without further prompts. This release selects the validated 1.14.32-dev.1 candidate. In-game appearance remains unverified.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "e287befd76bd4e055cf620d02225fb5c00d63823709fb653710025d5b95e0d86",
+  "packages": {
+    "DEV": "2d40a9539ef348bf6ea3ac5f3727ca05c9a97bdc62b56fd8b3dc228c5733c431",
+    "PROD": "05a91dcf0865a415806694fd821694092c7129c5e780c55cb8fb02f9160344eb"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "5bb518f7385ff8f37d1443c252138a7adddf768d21c4fc01b0255b6aa7723664",
+  "target": "forever",
+  "version": "1.14.33"
+}
