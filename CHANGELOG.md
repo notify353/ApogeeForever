@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-31
 
+- Reduce repeated loot lookups and keep History steady during live votes. Fix stale scrolling, interrupted resizing and idle timer recovery.
+
 - Show active rolls in a wider loot panel, keep completed drops in History and hide the empty live panel after 60 seconds.
 
 ## Unreleased - Forever 1.14.30 preparation
