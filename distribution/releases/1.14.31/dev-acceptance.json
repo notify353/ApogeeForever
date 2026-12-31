@@ -1,0 +1,17 @@
+{
+  "version": "1.14.31",
+  "installedDev": "1.14.30-dev.7",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "c90ee9d7a1d4e80b59e783705eae12ad044e4b5dfcbf2e6f9a7bcb848a1decbf",
+    "PROD": "e94d0bf035c5ac9465147f8ce175ca00a05cf08f59c38fb83754da6ebd510068"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [],
+  "notClaimed": [
+    "Live loot panel layout, vote timing, cancellations and History after reload",
+    "Live tank threat behavior and performance during large pulls",
+    "Resolution of loading-screen crashes",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}
