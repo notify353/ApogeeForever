@@ -1,3 +1,7 @@
+## Unreleased - 2026-12-31
+
+- Show active rolls in a wider loot panel, keep completed drops in History and hide the empty live panel after 60 seconds.
+
 ## Unreleased - Forever 1.14.30 preparation
 
 - Queued [Forever 1.14.30](distribution/releases/1.14.30/release-notes.md) for validation with the dungeon and loot updates from DEV.6.
