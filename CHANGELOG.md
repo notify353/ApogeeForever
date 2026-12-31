@@ -1,6 +1,25 @@
-## Unreleased - Forever 1.14.30 preparation
+## Unreleased - 2026-12-31
 
-- Queued [Forever 1.14.30](distribution/releases/1.14.30/release-notes.md) for validation with the dungeon and loot updates from DEV.6.
+- Skip retired loot votes on refresh, restore fewer rosters from large saves
+  and preserve verified winners when choice details are damaged.
+
+- Clarify how Heals handles threat events, assigns rows and updates target markers.
+
+- Fix full threat stacks skipping newly engaged enemies or leaving a vacancy during a combat update.
+
+- Keep the last 50 completed loot rolls in History. Active rolls stay separate.
+
+- Reduce tank threat work during large pulls and sustained combat while keeping all visible warnings current.
+
+- Reduce repeated loot lookups and keep History steady during live votes. Fix stale scrolling, interrupted resizing and idle timer recovery.
+
+- Show active rolls in a wider loot panel, keep completed drops in History and hide the empty live panel after 60 seconds.
+
+- Removed the verified 1.14.30 release from the pending validation queue.
+
+## [1.14.30] - 2026-12-30
+
+- Published [Forever 1.14.30](distribution/releases/1.14.30/release-notes.md) with refreshed dungeon listings, shared loot columns and earlier BoE warnings. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10756199) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.30) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/52881944989).
 
 ## Unreleased - 2026-12-30
 
