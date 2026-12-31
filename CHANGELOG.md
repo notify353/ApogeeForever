@@ -1,4 +1,14 @@
-## Unreleased - 2026-12-31 release queue maintenance
+## Unreleased - Forever 1.14.32 preparation
+
+- Queued [Forever 1.14.32](distribution/releases/1.14.32/release-notes.md) for validation with the tank HUD changes from DEV.3.
+
+## Unreleased - 2026-12-31
+
+- Fix missed tank HUD casts and channels when spell details arrive late or WoW hides the name and omits the cast ID. Reduce repeated work in the demo.
+
+- Show enemy health in cyan inside each tank threat row. The same line shows amber progress during timed casts and channels.
+
+- Keep confirmed totems out of the tank threat stack and waiting list. Enemies with an unknown creature type remain eligible.
 
 - Removed the verified 1.14.31 release from the pending validation queue.
 

@@ -1,0 +1,17 @@
+{
+  "version": "1.14.32",
+  "installedDev": "1.14.31-dev.3",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "1d2e53db4baf3a0db608a08b11c30aef77842b9f422e7f6f6f4b3e6e9817cd53",
+    "PROD": "a60c66ad9ec7e0a4763afd750e7012e4b953c220a6660c36e4d6e43d0ffc0c28"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [],
+  "notClaimed": [
+    "Live combat health, cast and channel display, including interrupted spells",
+    "Hostile totem detection when creature type is restricted",
+    "Resolution of loading-screen crashes",
+    "Separate PROD and CurseForge-client acceptance"
+  ]
+}
