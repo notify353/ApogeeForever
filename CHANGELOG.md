@@ -1,5 +1,7 @@
 ## Unreleased - 2026-12-31
 
+- Fix missed tank HUD casts and channels when spell details arrive late or WoW hides the name and omits the cast ID. Reduce repeated work in the demo.
+
 - Show enemy health in cyan inside each tank threat row. The same line shows amber progress during timed casts and channels.
 
 - Keep confirmed totems out of the tank threat stack and waiting list. Enemies with an unknown creature type remain eligible.
