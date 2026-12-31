@@ -15,9 +15,11 @@
 
 - Show active rolls in a wider loot panel, keep completed drops in History and hide the empty live panel after 60 seconds.
 
-## Unreleased - Forever 1.14.30 preparation
+- Removed the verified 1.14.30 release from the pending validation queue.
 
-- Queued [Forever 1.14.30](distribution/releases/1.14.30/release-notes.md) for validation with the dungeon and loot updates from DEV.6.
+## [1.14.30] - 2026-12-30
+
+- Published [Forever 1.14.30](distribution/releases/1.14.30/release-notes.md) with refreshed dungeon listings, shared loot columns and earlier BoE warnings. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10756199) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.30) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/52881944989).
 
 ## Unreleased - 2026-12-30
 
