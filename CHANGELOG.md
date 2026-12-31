@@ -1,3 +1,17 @@
+## Unreleased - 2026-12-30
+
+- Check for BoE warnings as soon as a roll opens and avoid rebuilding the loot panel when item details arrive.
+
+- Highlight confirmed Bind on Equip items in gold until you roll or pass in Forever. Preview the warning in the loot UI test.
+
+- Keep loot tracking active during temporary item or clock failures. Protect restored rolls from party changes and reduce work when scrolling or resizing the loot panel.
+
+- Forever loot shows party names once, keeps player columns across replacements and highlights confirmed wins in gold. Crowded rosters use wrapped names.
+
+- Refresh dungeon suggestions on View and use matching level ranges for chat headings and listing order. Connect Sunken Temple and Stratholme wording to live activities.
+
+- GroupAlert shows matching destinations and both offered support roles, flags solo players below the suggested range and retries missing dungeon names after login.
+
 ## Unreleased - 2026-12-27 release queue maintenance
 
 - Removed the verified 1.14.29 release from the pending validation queue.
