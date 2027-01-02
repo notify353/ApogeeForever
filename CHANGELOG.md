@@ -1,5 +1,6 @@
 ## Unreleased - 2027-01-02
 
+- Redesign Whispers with newest-first rows, class filtering, unread indicators, sender history and optional rate-limited Auto Who on arrival.
 - Remove hover tooltips from Tank and Heal while retaining one-click whispers.
 - Remove hover tooltips from Group Finder location pins while keeping one-click Who.
 - Ignore duplicate listings and retain Who answers for matching players when a roster update omits their zone or level. Refresh does not extend the five-minute zone lifetime.
