@@ -1,7 +1,8 @@
 ## Unreleased - 2027-01-02
 
+- Use official listings only. Find Groups and Refresh share a button. Stop clears results and retains filters. Removed recruitment chat, sound and wording settings.
 - Click a Group Finder or Whispers location pin once to submit a Who lookup without pressing Enter.
-- Pause Group Finder and recruitment sounds while grouped. Click Tank or Heal to immediately whisper "Need tank?" or "Need heals?" respectively.
+- Pause Group Finder while grouped. Click Tank or Heal to immediately whisper "Need tank?" or "Need heals?" respectively.
 - Show Group Finder roster zones with manual Who refresh, filter underlevel listings by dungeon and fill four missing Forever level ranges.
 
 ## Unreleased - 2026-12-31 release queue maintenance
