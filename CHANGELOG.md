@@ -1,6 +1,6 @@
 ## Unreleased - 2027-01-02
 
-- Remove hover tooltips from Find Groups, Refresh and Stop.
+- Remove hover tooltips from Find Groups, Refresh, Stop and the dungeon selector.
 - Limit Mark all read to the current view, keep the final inbox page full and cancel held actions when they become unavailable.
 - Redesign Whispers with newest-first rows, class filtering, unread indicators, sender history and optional rate-limited Auto Who on arrival.
 - Remove hover tooltips from Tank and Heal while retaining one-click whispers.
