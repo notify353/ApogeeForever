@@ -1,3 +1,7 @@
+## Unreleased - 2027-01-02
+
+- Show Group Finder roster zones with manual Who refresh, filter underlevel listings by dungeon and fill four missing Forever level ranges.
+
 ## Unreleased - 2026-12-31 release queue maintenance
 
 - Removed the verified 1.14.33 release from the pending validation queue.
