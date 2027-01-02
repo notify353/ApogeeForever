@@ -1,5 +1,6 @@
 ## Unreleased - 2027-01-02
 
+- Limit Mark all read to the current view, keep the final inbox page full and cancel held actions when they become unavailable.
 - Redesign Whispers with newest-first rows, class filtering, unread indicators, sender history and optional rate-limited Auto Who on arrival.
 - Remove hover tooltips from Tank and Heal while retaining one-click whispers.
 - Remove hover tooltips from Group Finder location pins while keeping one-click Who.

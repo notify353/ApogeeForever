@@ -97,13 +97,13 @@
       "version": "0.1.0-forever-beta.22"
     },
     {
-      "commit": "6fc351d0236ebac80ec8f882e9a3dcfef2d4596c",
+      "commit": "f3dcdd72d33200b45cb011652928998a97f7df28",
       "files": {
         "Alerts/Model.lua": "0afb0241725d8c3d540ad3e2658646fbc33ab2177c9db2eb12e87951a377e725",
         "Alerts/View.lua": "00e01cb6a1dba30aab6cedb8301051622be30515a9a2e19338b05c8c1932f799",
         "ApogeeGroupAlert.lua": "95d2ec242b4dfe34080780f5b83a4e4343105ed2e03a7110eacedeb19828e323",
         "ApogeeGroupAlert.toc": "1f2b933c8084cf231dc6b96eaf7e3d097ded46d58c1a3cd10c29b31e2eb20536",
-        "CHANGELOG.md": "841f73d9f6d28c4681da04766ffe67ea4870ed8daad4ba90693309b46889ac41",
+        "CHANGELOG.md": "5a23f7b8eccdf50929a72ba0fd7e8772fe306b960ea72f4dfbabbaa422b7608e",
         "Core/Client.lua": "ff2fe7d84ec6eeaccbda9d621edff646bb311286304f919654227c53ec939d83",
         "Core/Text.lua": "acc322a7745f82d37ba71aadc1fb488b7fcaedd0410841d9b70146c6dc0b5e0a",
         "Core/UI.lua": "c692afe0e02eb199bbf517beae43736abd2216ab79edab3963befb3b2859d4eb",
@@ -117,12 +117,12 @@
         "Matching/Dungeons.lua": "21211d03d266e19ee3bc387fb624b3cb8fbb0fb936ce3235080fe9a082e0c0ab",
         "Matching/Levels.lua": "a28a7cf771e39093aefd515ed1ca5a0e01d9a8079c38ac7aeeac7a35a30f727a",
         "Media/Textures/ApogeeLogo.png": "6b901741b85c06da51cf281bc437ff86c44ab65428951403ed047298d23fa10e",
-        "README.md": "4faa66f4f780f71a63ef93611b9a06bf718146cebe4fe8d057e46033839cfe2c",
+        "README.md": "b199dc766e72918b79ba76c70cd9824291ddeab0cfff2314ae7166a43779d94b",
         "Settings/View.lua": "583c7a5174a9fda6da95f42219cc717d84388de82bb5b0fd9803fadce1f52b6f",
         "THIRD_PARTY_NOTICES.md": "6c999d3ef098a2ee82642abce8e16d30e82f48495f58529fb56617f0a06486e6",
         "Whispers/Client.lua": "8d9b3466901400a0ff30ccb9ac86cea8b22b7198b18a77c3bfd409415554b0bb",
-        "Whispers/Model.lua": "09b646e3a94ac39d2e4afdcb8d2325e21c5930cc4419467d40d4486df6a8cd0d",
-        "Whispers/View.lua": "edb197bd0782bd38181292a99f67e1e228852abb47cb0868e313976f2d3ad43c"
+        "Whispers/Model.lua": "1b935c8bd46af65889e1182071c0e7ab8a2158af3918046234085bfe20266d2d",
+        "Whispers/View.lua": "83381e3df641c104e8958453e7cc16a7e42fa33057b2735f5e9c07389e677fcd"
       },
       "name": "ApogeeGroupAlert",
       "repository": "https://github.com/notify353/ApogeeGroupAlert.git",
@@ -225,7 +225,7 @@
     "commit": "eac66429006c4f1c3a99a168c5a64a9d5cc7cd18",
     "releaseCommit": "07612af0b5d9a0a2951df8b2a500cb5c37d5d125"
   },
-  "liveApiEvidenceSha256": "f19aaad0d5158beb3dd081df8dc0f70dc7dc6ba3d7d1735668a8cdf1aa335e6f",
+  "liveApiEvidenceSha256": "62ee47013671b1c7c6d464bfec9d971f3f71493e31d3ef289e4b720e5133a451",
   "projectId": 1608100,
   "publicChildren": [
     "ApogeeHeals",
@@ -257,5 +257,5 @@
       "toc": "ApogeeUI.toc"
     }
   ],
-  "version": "1.14.33-dev.9"
+  "version": "1.14.33-dev.10"
 }
