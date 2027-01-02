@@ -1,0 +1,23 @@
+{
+  "apiEvidenceSha256": "b1933599c60c0f2dad243cd00295ff1b717307112106be8e3e79bfa5fa4d74ba",
+  "authorization": {
+    "basis": "The owner explicitly approved merging the Group Finder and Whispers changes and publishing them to CurseForge on January 1, 2027 Pacific. This selection uses validated 1.14.33-dev.12. Live Auto Who and final UI behavior remain unverified.",
+    "kind": "owner-approved-early-release",
+    "nativeAccepted": false
+  },
+  "curseforge": {
+    "gameVersionTypeID": 88568,
+    "name": "1.60.1"
+  },
+  "notesSha256": "f636d10891ec2e38dfb2fc9978123a47d878e11de3be8b8911956b6da4ea3367",
+  "packages": {
+    "DEV": "8605315a9f0f8c4452b51042061a93f4c13c4c305aa3e7c0194f5926c1be6310",
+    "PROD": "86bd58236c3a3ff61f93dd29d94b94cbc90457d771f052c5f5dc031cb0f9c446"
+  },
+  "projectId": 1608100,
+  "releaseType": "release",
+  "schema": 1,
+  "sourceLockSha256": "b472ae1b4f661fe1fc53dea33c38cd0d643e5607ad5e0b6244efaf58435999da",
+  "target": "forever",
+  "version": "1.14.34"
+}

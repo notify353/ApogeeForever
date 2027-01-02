@@ -16,11 +16,13 @@ class RunnerTests(unittest.TestCase):
             root=Path(folder); (root/'tests').mkdir()
             local=root/'tests/native_spec.lua'; local.write_bytes(b'local export contract')
             portable=root/'tests/export_portable_spec.lua'; portable.write_bytes(b'mocked export contract')
-            policy={'Child': {'tests/native_spec.lua': d.sha(local.read_bytes())}}
+            policy={'Child': {'tests/native_spec.lua': (d.sha(local.read_bytes()), d.sha(b'second reviewed revision'))}}
             with patch.object(runner,'LOCAL_EXPORT_CONTRACTS',policy):
                 specs,local_only=runner.lua_specs(root,'Child')
                 self.assertEqual(specs,[portable])
                 self.assertEqual(local_only,['tests/native_spec.lua'])
+                local.write_bytes(b'second reviewed revision')
+                self.assertEqual(runner.lua_specs(root,'Child'),(specs,local_only))
                 local.write_bytes(b'changed test')
                 with self.assertRaisesRegex(ValueError,'Local export contract changed'):
                     runner.lua_specs(root,'Child')

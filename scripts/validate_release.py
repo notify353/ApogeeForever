@@ -10,13 +10,16 @@ import release_manifest as r
 from validate_candidates import verify_test_sources, git
 
 
-# These exact contracts execute Blizzard code from the owner's local beta export.
+# These exact contracts execute Blizzard code from the owner's local client exports.
 # They remain in validate_candidates.py's complete local run. Never replace that
 # authority with mocks or copy the proprietary export into a hosted checkout.
 LOCAL_EXPORT_CONTRACTS = {
-    'ApogeeKeybinds': {'tests/export_contract_spec.lua': 'c344972a4f119fbfc715bf948060a56284bc5c52614f09c8279f23e74a47d7c6'},
-    'ApogeeGroupAlert': {'tests/export_whisper_spec.lua': 'c0b7550818af18757b068a620691c395ca7667d5a4cbe349d8031bbed9d0221b'},
-    'ApogeeEssentials': {'tests/blizzard_errors_spec.lua': 'a48b138e895d191b69538596f4417edf810ec7d0a07d00171c342071aefbac16'},
+    'ApogeeKeybinds': {'tests/export_contract_spec.lua': ('c344972a4f119fbfc715bf948060a56284bc5c52614f09c8279f23e74a47d7c6',)},
+    'ApogeeGroupAlert': {'tests/export_whisper_spec.lua': (
+        'c0b7550818af18757b068a620691c395ca7667d5a4cbe349d8031bbed9d0221b',  # Classic Era snapshot
+        'c86ea5eef80fdda25a1b6f4f666c24c731b637e1c73358bacc1cd6bce15eef6f',  # Forever reply draft
+    )},
+    'ApogeeEssentials': {'tests/blizzard_errors_spec.lua': ('a48b138e895d191b69538596f4417edf810ec7d0a07d00171c342071aefbac16',)},
 }
 
 
@@ -24,10 +27,10 @@ def lua_specs(root, name):
     specs=sorted((root/'tests').glob('*_spec.lua'))
     if name=='ApogeeStats': specs+=sorted((root/'tests').glob('test_*.lua'))
     local_only=LOCAL_EXPORT_CONTRACTS.get(name,{})
-    for path,digest in local_only.items():
+    for path,digests in local_only.items():
         spec=root/path
         d.require(spec in specs, 'Local export contract missing; review test inventory: '+name+'/'+path)
-        d.require(d.sha(spec.read_bytes())==digest, 'Local export contract changed; review classification: '+name+'/'+path)
+        d.require(d.sha(spec.read_bytes()) in digests, 'Local export contract changed; review classification: '+name+'/'+path)
     return [p for p in specs if p.relative_to(root).as_posix() not in local_only],sorted(local_only)
 
 

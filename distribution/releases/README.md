@@ -22,7 +22,7 @@ client verification occurs during preparation. Native testing is separate.
 
 The portable release runner explicitly separates three hash-pinned local-export
 contracts (Keybinds exported API, Dungeons whisper parser and Essentials native
-error handler). They execute the owner's retained Blizzard beta source, which is
+error handler). They execute the owner's retained Blizzard client exports, which is
 not available on GitHub runners and is never redistributed. They still run in the
 complete local candidate validation. Hosted output labels them LOCAL EXPORT ONLY,
 not passed or native-accepted. A missing or changed test stops classification for
