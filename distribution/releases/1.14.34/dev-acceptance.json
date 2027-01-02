@@ -1,0 +1,16 @@
+{
+  "version": "1.14.34",
+  "installedDev": "1.14.33-dev.12",
+  "matchingRuntimeFiles": 102,
+  "packages": {
+    "DEV": "8605315a9f0f8c4452b51042061a93f4c13c4c305aa3e7c0194f5926c1be6310",
+    "PROD": "86bd58236c3a3ff61f93dd29d94b94cbc90457d771f052c5f5dc031cb0f9c446"
+  },
+  "nativeAccepted": false,
+  "ownerAcceptance": [],
+  "notClaimed": [
+    "Native Auto Who acceptance and server throttling",
+    "Final Group Finder and Whispers rendering in game",
+    "Separate PROD and CurseForge client acceptance"
+  ]
+}

@@ -1,3 +1,12 @@
+# Prepared selection - 2027-01-02
+
+[Forever 1.14.34](distribution/releases/1.14.34/manifest.json) selects
+1.14.33-dev.12 for build 71619. Each family matches all 102 Lua/XML files
+from its validated candidate. Only Group Alert gameplay changed. The owner
+explicitly approved integration and CurseForge publication. [Native checks](distribution/releases/1.14.34/dev-acceptance.json)
+remain open for Auto Who and final UI rendering. Require successful test,
+aggregate and release-1.14.34 checks on the merged main commit before tagging.
+
 # Prepared selection - 2026-12-31
 
 [Forever 1.14.33](distribution/releases/1.14.33/manifest.json) selects

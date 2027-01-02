@@ -1,4 +1,7 @@
-## Unreleased - 2027-01-02
+## [1.14.34] - 2027-01-02
+
+- [Forever 1.14.34](distribution/releases/1.14.34/release-notes.md) updates Group Finder and Whispers for build 71619.
+- Release checks recognize the reviewed Forever whisper parser test and retain the previous client test revision.
 
 - Remove hover tooltips from Find Groups, Refresh, Stop and the dungeon selector.
 - Limit Mark all read to the current view, keep the final inbox page full and cancel held actions when they become unavailable.
@@ -10,10 +13,6 @@
 - Click a Group Finder or Whispers location pin once to submit a Who lookup without pressing Enter.
 - Pause Group Finder while grouped. Click Tank or Heal to immediately whisper "Need tank?" or "Need heals?" respectively.
 - Show Group Finder roster zones with manual Who refresh, filter underlevel listings by dungeon and fill four missing Forever level ranges.
-
-## Unreleased - 2026-12-31 release queue maintenance
-
-- Removed the verified 1.14.33 release from the pending validation queue.
 
 ## [1.14.33] - 2026-12-31
 
