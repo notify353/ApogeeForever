@@ -1,3 +1,16 @@
+## Unreleased - 2027-01-02
+
+- Remove hover tooltips from Find Groups, Refresh, Stop and the dungeon selector.
+- Limit Mark all read to the current view, keep the final inbox page full and cancel held actions when they become unavailable.
+- Redesign Whispers with newest-first rows, class filtering, unread indicators, sender history and optional rate-limited Auto Who on arrival.
+- Remove hover tooltips from Tank and Heal while retaining one-click whispers.
+- Remove hover tooltips from Group Finder location pins while keeping one-click Who.
+- Ignore duplicate listings and retain Who answers for matching players when a roster update omits their zone or level. Refresh does not extend the five-minute zone lifetime.
+- Use official listings only. Find Groups and Refresh share a button. Stop clears results and retains filters. Removed recruitment chat, sound and wording settings.
+- Click a Group Finder or Whispers location pin once to submit a Who lookup without pressing Enter.
+- Pause Group Finder while grouped. Click Tank or Heal to immediately whisper "Need tank?" or "Need heals?" respectively.
+- Show Group Finder roster zones with manual Who refresh, filter underlevel listings by dungeon and fill four missing Forever level ranges.
+
 ## Unreleased - 2026-12-31 release queue maintenance
 
 - Removed the verified 1.14.33 release from the pending validation queue.

@@ -25,7 +25,7 @@ Five focused addons:
 
 - **Heals:** party frames, click healing and buff reminders.
 - **Keybinds:** configurable keyboard and mouse actions with combat HUDs.
-- **Group Alert:** dungeon group discovery and recruitment alerts.
+- **Group Alert:** official dungeon listings and incoming whispers.
 - **Essentials:** chat conveniences, UI fading and error controls.
 - **Stats:** role-aware gear guidance with NEED during loot rolls and UPGRADE on other item tooltips.
 
