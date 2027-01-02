@@ -1,6 +1,6 @@
 ## Unreleased - 2027-01-02
 
-- Pause Group Finder and recruitment sounds while grouped. Tank and Heal now draft "Need tank?" and "Need heals?" respectively.
+- Pause Group Finder and recruitment sounds while grouped. Click Tank or Heal to immediately whisper "Need tank?" or "Need heals?" respectively.
 - Show Group Finder roster zones with manual Who refresh, filter underlevel listings by dungeon and fill four missing Forever level ranges.
 
 ## Unreleased - 2026-12-31 release queue maintenance
