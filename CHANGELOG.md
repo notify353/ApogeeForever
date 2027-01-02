@@ -1,6 +1,10 @@
+## Unreleased - 2027-01-02 release queue maintenance
+
+- Removed the verified 1.14.34 release from the pending validation queue.
+
 ## [1.14.34] - 2027-01-02
 
-- [Forever 1.14.34](distribution/releases/1.14.34/release-notes.md) updates Group Finder and Whispers for build 71619.
+- [Forever 1.14.34](distribution/releases/1.14.34/release-notes.md) updates Group Finder and Whispers for build 71619. The [CurseForge](https://www.curseforge.com/wow/addons/apogee-party-health-bars/files/10823305) and [GitHub](https://github.com/notify353/ApogeeForever/releases/tag/v1.14.34) downloads [matched the approved package](https://github.com/notify353/ApogeeForever/actions/runs/53268887353).
 - Release checks recognize the reviewed Forever whisper parser test and retain the previous client test revision.
 
 - Remove hover tooltips from Find Groups, Refresh, Stop and the dungeon selector.
