@@ -235,7 +235,7 @@ class LauncherTests(unittest.TestCase):
                     m.put(Path(folder)/family,payload)
                 command=['lua',str(ROOT/'tests/distribution/shared_settings.lua'),folder,'launcher']
                 if target != 'era':
-                    command.append('--dual-spec')
+                    command.extend(['--dual-spec', '--official-only'])
                 subprocess.run(command,check=True)
                 subprocess.run(['lua',str(ROOT/'tests/distribution/master_selection.lua'),folder,target],check=True)
 

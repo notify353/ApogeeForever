@@ -2,6 +2,7 @@
 local root = assert(arg[1])
 local sharedSupport = arg[2] == "launcher"
 local dualSpec = arg[3] == "--dual-spec"
+local officialOnly = arg[4] == "--official-only"
 local families = arg[3] and not dualSpec and {arg[3]} or {"PROD", "DEV"}
 local owners = {
     {"ApogeeHeals", "UI/Settings.lua", "Heals"},
@@ -166,7 +167,10 @@ local function load(owner, family, denied, saved, unavailable)
     if denied then assert(#frames==start); return end
     if owner[1]=="ApogeeHeals" then A.Settings.Create()
     elseif owner[1]=="ApogeeKeybinds" then A.Settings.Build()
-    elseif owner[1]=="ApogeeGroupAlert" then A.testView=A.SettingsView.New({}, {excludedClasses={},selectedPlaystyles={}}, noop)
+    elseif owner[1]=="ApogeeGroupAlert" then
+        local prefs={excludedClasses={},selectedPlaystyles={}}
+        if officialOnly then A.testView=A.SettingsView.New(prefs,noop,noop)
+        else A.testView=A.SettingsView.New({},prefs,noop) end
     elseif owner[1]=="ApogeeEssentials" then A.BuildSettings()
     else
         local event=frames[start+1]
@@ -206,7 +210,16 @@ local function load(owner, family, denied, saved, unavailable)
                             "Only scoped settings controls are allowed")
                     end
                 end
-                assert(find(child.frame,function(c) return c.kind=="Button" and c.text=="Defaults" end))
+                if officialOnly then
+                    assert(hasClassFilters and hasPlaystyles)
+                    assert(find(child.frame,function(c) return c.text=="Group Finder filters" end))
+                    assert(find(child.frame,function(c) return c.kind=="Button" and c.text=="Whispers" end))
+                    for _,label in ipairs({"Defaults","Dungeon wording","Filters","Recognized wording"}) do
+                        assert(not find(child.frame,function(c) return c.text==label end))
+                    end
+                else
+                    assert(find(child.frame,function(c) return c.kind=="Button" and c.text=="Defaults" end))
+                end
                 if hasClassFilters then
                     assert(find(child.frame,function(c) return c.kind=="Button" and c.text=="Clear exclusions" end))
                     local checks=0
@@ -219,7 +232,7 @@ local function load(owner, family, denied, saved, unavailable)
                 end
                 local headings=0
                 find(child.frame,function(label) if label.kind=="FontString" and label.font=="GameFontNormal" then headings=headings+1 end; return false end)
-                assert(headings==(hasPlaystyles and 4 or hasClassFilters and 3 or 2),"Dungeons headings retain native font families")
+                assert(headings==(officialOnly and 3 or hasPlaystyles and 4 or hasClassFilters and 3 or 2),"Dungeons headings retain native font families")
                 local row=A.UI.ListButton(widget(),0,0,200)
                 row:Present("Example",true,false,"Shared")
                 local selected=assert(find(row,function(c) return c.kind=="FontString" and c.text=="Example" end))
