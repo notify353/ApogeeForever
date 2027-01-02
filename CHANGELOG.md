@@ -1,5 +1,6 @@
 ## Unreleased - 2027-01-02
 
+- Click a Group Finder or Whispers location pin once to submit a Who lookup without pressing Enter.
 - Pause Group Finder and recruitment sounds while grouped. Click Tank or Heal to immediately whisper "Need tank?" or "Need heals?" respectively.
 - Show Group Finder roster zones with manual Who refresh, filter underlevel listings by dungeon and fill four missing Forever level ranges.
 
